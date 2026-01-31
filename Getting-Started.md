@@ -84,7 +84,7 @@ This part is where the actual Dialogue stuff is in.
 
 Just write what you want in both of these fields, and then it'll be all gravy.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0dc858b-0ed2-4e16-ab76-e1b48b0e0fd4" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e0dc858b-0ed2-4e16-ab76-e1b48b0e0fd4" />
 
 **Now you've added a character and a dialogue entry to the Scenario!**
 
@@ -94,7 +94,7 @@ Just write what you want in both of these fields, and then it'll be all gravy.
 
 Just press this button on the bottom left of the viewport to view the scenario as if in the game.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
 
 ### (EXTRA) Adding Color to the Dialogue
 
