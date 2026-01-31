@@ -5,47 +5,72 @@
 
 ---
 
-**Camera Triggers**
-- [Camera: Move](https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Move)
-- [Camera: Zoom](https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Zoom)
-- Camera: Shake
+<details>
+  <summary><strong>Camera Triggers</strong></summary>
+  <ul>
+    <li><a href="https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Move">Camera: Move</a></li>
+    <li><a href="https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Zoom">Camera: Zoom</a></li>
+    <li>Camera: Shake</li>
+  </ul>
+</details>
 
-**Character Triggers**
-- Character: Move
-- Character: Scale
-- Character: Shake
-- Character: Set Expression
+<details>
+  <summary><strong>Character Triggers</strong></summary>
+  <ul>
+    <li>Character: Move</li>
+    <li>Character: Scale</li>
+    <li>Character: Shake</li>
+    <li>Character: Set Expression</li>
+  </ul>
+</details>
 
-**Character Filter Triggers**
-- Character Filter: Blur
-- Character Filter: Brightness
-- Character Filter: Contrast
-- Character Filter: Saturate
-- Character Filter: Hue Rotate
-- Character Filter: Invert
-- Character Filter: Grayscale
-- Character Filter: Set Transition
+<details>
+  <summary><strong>Character Filter Triggers</strong></summary>
+  <ul>
+    <li>Character Filter: Blur</li>
+    <li>Character Filter: Brightness</li>
+    <li>Character Filter: Contrast</li>
+    <li>Character Filter: Saturate</li>
+    <li>Character Filter: Hue Rotate</li>
+    <li>Character Filter: Invert</li>
+    <li>Character Filter: Grayscale</li>
+    <li>Character Filter: Set Transition</li>
+  </ul>
+</details>
 
-**Prop Triggers**
-- Prop: Move
-- Prop: Scale
+<details>
+  <summary><strong>Prop Triggers</strong></summary>
+  <ul>
+    <li>Prop: Move</li>
+    <li>Prop: Scale</li>
+  </ul>
+</details>
 
-**Prop Filter Triggers**
-- Prop Filter: Blur
-- Prop Filter: Brightness
-- Prop Filter: Contrast
-- Prop Filter: Saturate
-- Prop Filter: Hue Rotate
-- Prop Filter: Invert
-- Prop Filter: Grayscale
-- Prop Filter: Set Transition
+<details>
+  <summary><strong>Prop Filter Triggers</strong></summary>
+  <ul>
+    <li>Prop Filter: Blur</li>
+    <li>Prop Filter: Brightness</li>
+    <li>Prop Filter: Contrast</li>
+    <li>Prop Filter: Saturate</li>
+    <li>Prop Filter: Hue Rotate</li>
+    <li>Prop Filter: Invert</li>
+    <li>Prop Filter: Grayscale</li>
+    <li>Prop Filter: Set Transition</li>
+  </ul>
+</details>
 
-**World / Background Filter Triggers**
-- Filter: Blur
-- Filter: Brightness
-- Filter: Contrast
-- Filter: Saturate
-- Filter: Hue Rotate
-- Filter: Invert
-- Filter: Grayscale
-- Filter: Set Transition
+<details>
+  <summary><strong>World / Background Filter Triggers</strong></summary>
+  <ul>
+    <li>Filter: Blur</li>
+    <li>Filter: Brightness</li>
+    <li>Filter: Contrast</li>
+    <li>Filter: Saturate</li>
+    <li>Filter: Hue Rotate</li>
+    <li>Filter: Invert</li>
+    <li>Filter: Grayscale</li>
+    <li>Filter: Set Transition</li>
+  </ul>
+</details>
+
