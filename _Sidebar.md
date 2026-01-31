@@ -48,6 +48,8 @@
   </ul>
 </details>
 
+<br>
+
 <!-- <details>
   <summary><strong>Character Filter Triggers</strong></summary>
   <ul>
