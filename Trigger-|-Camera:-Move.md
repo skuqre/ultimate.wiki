@@ -2,28 +2,28 @@ This trigger moves the camera to a set position or to a position from the camera
 
 ---
 
-### X `x` (float)
+### X
 Horizontal position.
 
-### Y `y` (float)
+### Y
 Vertical position.
 
-### Angle `angle` (float)
+### Angle
 Rotational position.
 
-### Position Mode `mode`
+### Position Mode
 How the system will use these values.
 - Absolute `absolute` - Moves the camera's position to the `x` and `y` coordinates.
 - Relative `relative` (default) - Moves the camera's position by `x` and `y` units relative to the camera's current position.
 
-### Duration `duration` (float)
+### Duration
 How long this trigger will last.
 
-### Easing Type `easeType`
+### Easing Type
 How the character will be moved. See https://easings.net/ for an idea as to how this works.<br>
 Sinusoidal is the default easing type.
 
-### Easing Direction `easeDirection`
+### Easing Direction
 How much the easing will affect the movement.
 - In `in` - The easing effect occurs **at the start** of the trigger.
 - Out `out` - The easing effect occurs **at the end** of the trigger.
