@@ -1,9 +1,13 @@
 <br>
 
+### Home
+
 - [Welcome!](/skuqre/ultimate/wiki/)
 - [Getting Started / Basic Flow](/skuqre/ultimate/wiki/Getting-Started/)
 
 ---
+
+### Triggers
 
 <details>
   <summary><strong>Camera Triggers</strong></summary>
@@ -74,3 +78,6 @@
   </ul>
 </details>
 
+---
+
+<br>
