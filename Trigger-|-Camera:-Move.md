@@ -25,6 +25,6 @@ Sinusoidal is the default easing type.
 
 ### Easing Direction
 How much the easing will affect the movement.
-- In `in` - The easing effect occurs **at the start** of the trigger.
-- Out `out` - The easing effect occurs **at the end** of the trigger.
-- In and Out `inOut` (default) - The easing effect occurs **both at the start and the end** of the trigger.
+- In - The easing effect occurs **at the start** of the trigger.
+- Out - The easing effect occurs **at the end** of the trigger.
+- In and Out (default) - The easing effect occurs **both at the start and the end** of the trigger.
