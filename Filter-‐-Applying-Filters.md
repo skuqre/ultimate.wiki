@@ -9,7 +9,7 @@ Currently, there are sub-groups of triggers: `Character`, `Prop`, and `World / B
 | [Blur](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/blur) | Applies a Gaussian blur to the object. |
 | [Brightness](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/brightness) | Applies a linear multiplier value to the object, making it brighter or darker. |
 | [Contrast](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/contrast) | Adjusts the contrast of the object. |
-| [Saturate](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/saturate) | Adjusts the images to be super-saturated or desaturated. |
+| [Saturate](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/saturate) | Adjusts the object to be super-saturated or desaturated. |
 | [Hue Rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/hue-rotate) | Adjusts the hue of the object. Moreover, it rotates the hue. |
 | [Invert](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/invert) | Adjusts the object to invert all color. |
 | [Grayscale](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/grayscale) | Adjusts the object to lose all color. |
