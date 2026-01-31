@@ -8,7 +8,7 @@
 ### Dialogue
 
 - [Text Formatting](/skuqre/ultimate/wiki/Dialogue---Text-Formatting/)
-- [Fancy Text Animations](/skuqre/ultimate/wiki/Dialogue---Fancy-Text/)
+- [Fancy Text Animations](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text/)
 - Moving the Camera
 - Moving and Changing the Background
 - Background Music, Sound Effects, and Voice-overs
