@@ -20,17 +20,17 @@
   <ul>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Camera-‐-Move/">Camera: Move</a></li>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Camera-‐-Zoom/">Camera: Zoom</a></li>
-    <li>Camera: Shake</li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Camera-‐-Shake/">Camera: Shake</a></li>
   </ul>
 </details>
 
 <details>
   <summary><strong>Character Triggers</strong></summary>
   <ul>
-    <li>Character: Move</li>
-    <li>Character: Scale</li>
-    <li>Character: Shake</li>
-    <li>Character: Set Expression</li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Move/">Character: Move</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Scale/">Character: Scale</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Shake/">Character: Shake</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Set-Expression/">Character: Set Expression</a></li>
   </ul>
 </details>
 
