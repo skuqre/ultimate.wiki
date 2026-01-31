@@ -13,8 +13,8 @@ Rotational position.
 
 ### Position Mode
 How the system will use these values.
-- Absolute `absolute` - Moves the camera's position to the `x` and `y` coordinates.
-- Relative `relative` (default) - Moves the camera's position by `x` and `y` units relative to the camera's current position.
+- Absolute - Moves the camera's position to the X and Y coordinates.
+- Relative (default) - Moves the camera's position by X and Y units relative to the camera's current position.
 
 ### Duration
 How long this trigger will last.
