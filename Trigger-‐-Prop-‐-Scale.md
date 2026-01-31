@@ -12,7 +12,7 @@ The scale for the prop to change to.
 How long this trigger will last.
 
 ### Easing Type
-How the zoom will be eased. See https://easings.net/ for an idea as to how this works.<br>
+How the scale will be eased. See https://easings.net/ for an idea as to how this works.<br>
 Sinusoidal is the default easing type.
 
 ### Easing Direction

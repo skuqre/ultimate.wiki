@@ -20,7 +20,7 @@ How the system will use these values.
 How long this trigger will last.
 
 ### Easing Type
-How the character will be moved. See https://easings.net/ for an idea as to how this works.<br>
+How the camera will be moved. See https://easings.net/ for an idea as to how this works.<br>
 Sinusoidal is the default easing type.
 
 ### Easing Direction
