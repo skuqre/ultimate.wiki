@@ -7,7 +7,7 @@
 
 ### Dialogue
 
-- Text Formatting
+- [Text Formatting](/skuqre/ultimate/wiki/Dialogue---Text-Formatting/)
 - Fancy Text Animations
 - Moving the Camera
 - Moving and Changing the Background
@@ -24,8 +24,8 @@
 <details>
   <summary><strong>Camera Triggers</strong></summary>
   <ul>
-    <li><a href="https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Move">Camera: Move</a></li>
-    <li><a href="https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Zoom">Camera: Zoom</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Camera-‐-Move/">Camera: Move</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Camera-‐-Zoom/">Camera: Zoom</a></li>
     <li>Camera: Shake</li>
   </ul>
 </details>
