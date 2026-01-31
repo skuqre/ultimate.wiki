@@ -9,7 +9,7 @@
 
 - [Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Text-Formatting/)
 - [Fancy Text](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text/)
-- [Jumping](skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
+- [Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
 
 ---
 
