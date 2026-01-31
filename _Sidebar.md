@@ -1,2 +1,4 @@
 - [Welcome!](/skuqre/ultimate/wiki/)
 - [Getting Started / Basic Flow](/skuqre/ultimate/wiki/Getting-Started/)
+  - [Adding Characters](https://github.com/skuqre/ultimate/wiki/Getting-Started/#adding-characters)
+  - [Adding Dialogue](https://github.com/skuqre/ultimate/wiki/Getting-Started/#adding-dialogue)
