@@ -5,6 +5,20 @@
 
 ---
 
+### Dialogue
+
+- Text Formatting
+- Fancy Text Animations
+- Moving the Camera
+- Moving and Changing the Background
+- Background Music, Sound Effects, and Voice-overs
+- Fading Characters
+- Fading In, Out, and to Black
+- Jumping
+- Duration
+
+---
+
 ### Triggers
 
 <details>
