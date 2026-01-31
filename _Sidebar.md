@@ -1,5 +1,3 @@
-<br>
-
 ### Home
 
 - [Welcome!](/skuqre/ultimate/wiki/)
@@ -77,7 +75,3 @@
     <li>Filter: Set Transition</li>
   </ul>
 </details>
-
----
-
-<br>
