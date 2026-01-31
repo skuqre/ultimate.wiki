@@ -13,6 +13,12 @@
 
 ---
 
+### Filters
+
+- [Applying Filters](/skuqre/ultimate/wiki/Filter-‐-Applying-Filters/)
+
+---
+
 ### Triggers
 
 <details>
@@ -35,6 +41,14 @@
 </details>
 
 <details>
+  <summary><strong>Prop Triggers</strong></summary>
+  <ul>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Move/">Prop: Move</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Scale/">Prop: Scale</a></li>
+  </ul>
+</details>
+
+<!-- <details>
   <summary><strong>Character Filter Triggers</strong></summary>
   <ul>
     <li>Character Filter: Blur</li>
@@ -45,14 +59,6 @@
     <li>Character Filter: Invert</li>
     <li>Character Filter: Grayscale</li>
     <li>Character Filter: Set Transition</li>
-  </ul>
-</details>
-
-<details>
-  <summary><strong>Prop Triggers</strong></summary>
-  <ul>
-    <li>Prop: Move</li>
-    <li>Prop: Scale</li>
   </ul>
 </details>
 
@@ -82,4 +88,4 @@
     <li>Filter: Grayscale</li>
     <li>Filter: Set Transition</li>
   </ul>
-</details>
+</details> -->
