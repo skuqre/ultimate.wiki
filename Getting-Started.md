@@ -90,9 +90,9 @@ Just write what you want in both of these fields, and then it'll be all gravy.
 
 ### Playing the Scenario
 
-<img style="max-width: 60%" alt="image" src="https://github.com/user-attachments/assets/54a2aafb-63e8-403e-9728-b8b39d5baccf" />
+<img style="max-width: 30%" alt="image" src="https://github.com/user-attachments/assets/54a2aafb-63e8-403e-9728-b8b39d5baccf" />
 
-Just press this button on the bottom left of the viewport to view the scenario as if in the game.
+Just press this button on the bottom left of the viewport to view the scenario as if it's in the game.
 
 <img style="max-width: 60%" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
 
