@@ -47,7 +47,9 @@
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Scale/">Prop: Scale</a></li>
   </ul>
 </details>
+
 <br>
+
 <!-- <details>
   <summary><strong>Character Filter Triggers</strong></summary>
   <ul>
