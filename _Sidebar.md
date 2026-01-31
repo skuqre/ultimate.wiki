@@ -5,4 +5,6 @@
 
 ---
 
-**Triggers**
+**Camera Triggers**
+- [Camera: Move](https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Move)
+- [Camera: Zoom](https://github.com/skuqre/ultimate/wiki/Trigger-%7C-Camera:-Zoom)
