@@ -87,17 +87,13 @@ Make your text whirl in a circle.
 ## Glow
 
 ```html
-<gl b="4" c="#ff0000">I glow red now.</gl>
+<gl x="0" y="0" b="4" c="#ff0000">I glow red now.</gl>
 ```
 <img width="425" height="60" alt="image" src="https://github.com/user-attachments/assets/ba0a5b95-1ddf-4a43-ad53-2af4ca8c4760" />
 
 Make your text glow.
 
-It's highly recommended that the color be the same as the text as to how the Dialogue typing system works.
-```html
-<cl c="#ff0000"><gl b="4" c="#ff0000">I glow red now.</gl></cl>
-```
-<img width="425" height="60" alt="image" src="https://github.com/user-attachments/assets/9aa376de-22f6-4ccb-82bd-bf3adcabf17d" />
-
+- **X Offset** (`x`): The horizontal offset of the shadow from the text.
+- **Y Offset** (`y`): The vertical offset of the shadow from the text.
 - **Blur Amount** (`b`): The blur factor of the glow. Higher means blurrier.
 - **Color** (`c`): The color of the glow. Can be any CSS-parsable color value (HEX code, `rgba()`, `rgb()`, etc.).
