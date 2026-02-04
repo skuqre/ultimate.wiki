@@ -40,7 +40,7 @@ Having a VO play in an entry will disable the typing sound effect. In the Logs, 
 
 **Stop BGM**, **Stop SFX**, and **Stop VO** allows you to stop leftover audio from the previous Dialogue Entry.
 
-The number to the right of the checkbox is the duration of the fade. If you want it instantly, set it to `0`.
+The number to the right of the checkbox is the duration of the fade. If you want it to stop instantly, set it to `0`.
 
 ## Other things to take note
 
