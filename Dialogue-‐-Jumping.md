@@ -1,6 +1,4 @@
-Jumping is an easy way to create complex dialogue trees and make choices matter.
-
-By default, a Scenario is linear. It will always go in a straight line.
+Jumping is the game's way of creating branching paths for dialogue. In layman's terms, if set, the current dialogue will "jump" to a different dialogue when progressing through the Scenario.
 
 ## Entry Jumping
 Entry Jumping is available at the lowest part of the Edit Panel while having a Dialogue Entry selected.

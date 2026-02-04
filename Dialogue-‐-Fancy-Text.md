@@ -1,6 +1,5 @@
-If you want to go the extra mile and add fancy text styling to your text, it's possible!
+If you want to accentuate better in dialogue, certain styles of fancy text is possible. Do note that these effects do not apply in certain areas like the Log menu.
 
----
 
 ## Example Usage
 ```html

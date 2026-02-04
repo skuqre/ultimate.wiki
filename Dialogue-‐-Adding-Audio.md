@@ -1,7 +1,3 @@
-Background music is an essential part of a Scenario.
-
-Scrolling down the Edit Panel while having a Dialogue Entry selected, you will stumble the fields that handle audio.
-
 ## Playing BGM (Background Music)
 
 <img width="463" height="240" alt="image" src="https://github.com/user-attachments/assets/15314345-c49a-4d09-935e-594e5309d474" />

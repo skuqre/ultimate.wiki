@@ -1,6 +1,4 @@
-There are some simple text formatting tags available for you to use in a Dialogue's Content.
-
----
+You can add simple text formatting tags to add emphasis or style to your dialogue. Do note that the custom styles can only apply to certain areas of the interface.
 
 ## Example Usage
 
