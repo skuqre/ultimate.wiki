@@ -38,9 +38,17 @@ Select your character by clicking on it in the Character Panel. When it has a gr
 
 While having a character selected, the Inspector Panel will allow you to change the character's initial position, scale, rotate, and opacity. Modify these values until you feel they look right.
 
-<img width="465" height="348" alt="image" src="https://github.com/user-attachments/assets/f8a88707-f5ec-4e73-8c9d-ec1ed2b36af8" />
+<img width="463" height="271" alt="image" src="https://github.com/user-attachments/assets/f7282bf8-15e3-4c6d-8548-4fa8ac5ee1ca" />
 
 If you've now finished changing them to your liking, we can now move on and add dialogue for them to speak.
+
+<details>
+<summary><b>Did you load a custom model that has a talking animation?</b></summary>
+<p>
+If your custom model <b>does not</b> have the animations <code>talk_start</code> and <code>talk_end</code>, it is <b>highly recommended</b> you set the correct animations through the "Talk Start Animation" and "Talk End Animation" drop-downs.
+</p>
+<img width="464" height="171" alt="image" src="https://github.com/user-attachments/assets/2546bd62-3b2a-4786-8ef2-4dc18329b0e9" />
+</details>
 
 ## Adding Dialogue
 The panel at the bottom left is the Dialogue Panel. This panel lists the Dialogue Entries in the Scenario.
