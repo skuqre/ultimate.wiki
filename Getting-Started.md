@@ -7,7 +7,7 @@ The panel at the top left is the Character Panel. This panel lists the character
 
 Press the "+" button beside the Character header to add a new Character.
 
-<img width="480" height="65" alt="image" src="https://github.com/user-attachments/assets/bcb487ca-b486-4ca1-86bc-e777c0fdca0a" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/bcb487ca-b486-4ca1-86bc-e777c0fdca0a" />
 
 It will open up a menu that gives you two choices: **Look through NKAS**, or **Locally loaded files**.
 - **Look through NKAS** will allow you to search through the [NKAS viewer](https://nkas.pages.dev/viewer/)'s available models and add them straight into the Scenario. Just search for the character you want, then press the "+" button beside them.
@@ -38,11 +38,11 @@ Select your character by clicking on it in the Character Panel. When it has a gr
 
 While having a character selected, the Inspector Panel will allow you to change the character's initial position, scale, rotate, and opacity. Modify these values until you feel they look right.
 
-<img width="463" height="271" alt="image" src="https://github.com/user-attachments/assets/f7282bf8-15e3-4c6d-8548-4fa8ac5ee1ca" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/f7282bf8-15e3-4c6d-8548-4fa8ac5ee1ca" />
 
 There are composition guides available if you need help in positioning the character. The toggles for them are located on the top left of the viewport.
 
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/941ba493-98d3-4d46-80df-f2e1edacb2db" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/941ba493-98d3-4d46-80df-f2e1edacb2db" />
 
 If you've now finished changing them to your liking, we can now move on and add dialogue for them to speak.
 
@@ -52,7 +52,7 @@ If you've now finished changing them to your liking, we can now move on and add 
 <p>
 If your custom model <b>does not</b> have the animations <code>talk_start</code> and <code>talk_end</code>, it is <b>highly recommended</b> you set the correct animations through the "Talk Start Animation" and "Talk End Animation" drop-downs.
 </p>
-<img width="464" height="171" alt="image" src="https://github.com/user-attachments/assets/2546bd62-3b2a-4786-8ef2-4dc18329b0e9" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/2546bd62-3b2a-4786-8ef2-4dc18329b0e9" />
 </details>
 
 ## Adding Dialogue
@@ -79,7 +79,7 @@ Going down, there'll be a sleuth of new fields to use, but let's look at the mos
 
 ### Character
 
-<img width="465" height="378" alt="image" src="https://github.com/user-attachments/assets/1eaa6bf7-87ec-4364-b01d-6b6579816e75" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/1eaa6bf7-87ec-4364-b01d-6b6579816e75" />
 
 This part is where most stuff with Characters are handled.
 - **Character**: This allows you to select the character that will speak. Select the character you just added so that they can do their talking animations (`talk_start` and `talk_end`) while the dialogue types in.
@@ -89,7 +89,7 @@ This part is where most stuff with Characters are handled.
 
 ### Dialogue
 
-<img width="465" height="214" alt="image" src="https://github.com/user-attachments/assets/059ea701-6f0b-46df-9616-6160961f1b8a" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/059ea701-6f0b-46df-9616-6160961f1b8a" />
 
 This part is where the actual Dialogue stuff is in.
 - **Name**: Who says this dialogue?
@@ -97,27 +97,27 @@ This part is where the actual Dialogue stuff is in.
 
 Just write what you want in both of these fields, and then it'll be all gravy.
 
-<img style="max-width: 100%; aspect-ratio: 16 / 9;" alt="image" src="https://github.com/user-attachments/assets/39157942-dd8b-474a-a170-c21815228cc3" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/39157942-dd8b-474a-a170-c21815228cc3" />
 
 **Now you've added a character and a dialogue entry to the Scenario!**
 
 ### Playing the Scenario
 
-<img alt="image" src="https://github.com/user-attachments/assets/ef48149e-1f51-473d-89a1-c5488091a255" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/ef48149e-1f51-473d-89a1-c5488091a255" />
 
 Just press this button on the bottom left of the viewport to view the scenario as if it's in the game.
 
-<img style="max-width: 100%; aspect-ratio: 16 / 9;" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
 
 ### Saving and Loading Scenarios
 
 To save Scenarios, press this button in the Inspector Panel. The keybind `CTRL` + `S` works as well.
 
-<img width="481" height="65" alt="image" src="https://github.com/user-attachments/assets/e27fd224-9770-4b8e-8f3c-3f11809f153c" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/e27fd224-9770-4b8e-8f3c-3f11809f153c" />
 
 To load Scenarios, press this button in the Inspector Panel. The keybind for this is `CTRL` + `O`.
 
-<img width="481" height="65" alt="image" src="https://github.com/user-attachments/assets/6332ac56-894f-4ff8-a0c7-39db26d13aed" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/6332ac56-894f-4ff8-a0c7-39db26d13aed" />
 
 ### (EXTRA) Adding Color to the Dialogue
 
@@ -127,21 +127,21 @@ Common behavior in the game is that most NPCs have this colored to white and pla
 
 A button in the Character Panel's header allows you to define what names have what color. Click the palette button.
 
-<img width="480" height="65" alt="image" src="https://github.com/user-attachments/assets/e4dc51cd-0ddc-4f08-8790-50bd4ef596ad" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/e4dc51cd-0ddc-4f08-8790-50bd4ef596ad" />
 
 This opens up the Color Definitions menu.
 
-<img width="468" height="436" alt="image" src="https://github.com/user-attachments/assets/fd39836e-276a-4cd4-9e95-c4d5adbbb20f" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/fd39836e-276a-4cd4-9e95-c4d5adbbb20f" />
 
 Let's add a new definition by clicking on "Add new definition."
 
-<img width="468" height="436" alt="image" src="https://github.com/user-attachments/assets/880761b6-e635-475a-84f6-4351c158e466" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/880761b6-e635-475a-84f6-4351c158e466" />
 
 You can change the part with "New Color Definition" to the name of the character you want to have a colored strip. I have Einkk in my list, so I'll change it to Einkk.
 
 The white square beside it is the actual color. Clicking on it will open up a color picker. I have my own color for Einkk (`#c2cfa1`), so I'll be setting mine to that.
 
-<img width="468" height="436" alt="image" src="https://github.com/user-attachments/assets/3723b4e1-e934-4118-a3af-192bdc88f8e2" />
+<img style="max-width: 100%" alt="image" src="https://github.com/user-attachments/assets/3723b4e1-e934-4118-a3af-192bdc88f8e2" />
 
 Press "Save" to save your changes.
 
