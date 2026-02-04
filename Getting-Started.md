@@ -40,7 +40,12 @@ While having a character selected, the Inspector Panel will allow you to change 
 
 <img width="463" height="271" alt="image" src="https://github.com/user-attachments/assets/f7282bf8-15e3-4c6d-8548-4fa8ac5ee1ca" />
 
+There are composition guides available if you need help in positioning the character. The toggles for them are located on the top left of the viewport.
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/941ba493-98d3-4d46-80df-f2e1edacb2db" />
+
 If you've now finished changing them to your liking, we can now move on and add dialogue for them to speak.
+
 
 <details>
 <summary><b>Did you load a custom model that has a talking animation?</b></summary>
@@ -92,17 +97,27 @@ This part is where the actual Dialogue stuff is in.
 
 Just write what you want in both of these fields, and then it'll be all gravy.
 
-<img style="max-width: 60%" alt="image" src="https://github.com/user-attachments/assets/e0dc858b-0ed2-4e16-ab76-e1b48b0e0fd4" />
+<img style="max-width: 100%; aspect-ratio: 16 / 9;" alt="image" src="https://github.com/user-attachments/assets/39157942-dd8b-474a-a170-c21815228cc3" />
 
 **Now you've added a character and a dialogue entry to the Scenario!**
 
 ### Playing the Scenario
 
-<img style="max-width: 30%" alt="image" src="https://github.com/user-attachments/assets/54a2aafb-63e8-403e-9728-b8b39d5baccf" />
+<img alt="image" src="https://github.com/user-attachments/assets/ef48149e-1f51-473d-89a1-c5488091a255" />
 
 Just press this button on the bottom left of the viewport to view the scenario as if it's in the game.
 
-<img style="max-width: 60%" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
+<img style="max-width: 100%; aspect-ratio: 16 / 9;" alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
+
+### Saving and Loading Scenarios
+
+To save Scenarios, press this button in the Inspector Panel. The keybind `CTRL` + `S` works as well.
+
+<img width="481" height="65" alt="image" src="https://github.com/user-attachments/assets/e27fd224-9770-4b8e-8f3c-3f11809f153c" />
+
+To load Scenarios, press this button in the Inspector Panel. The keybind for this is `CTRL` + `O`.
+
+<img width="481" height="65" alt="image" src="https://github.com/user-attachments/assets/6332ac56-894f-4ff8-a0c7-39db26d13aed" />
 
 ### (EXTRA) Adding Color to the Dialogue
 
