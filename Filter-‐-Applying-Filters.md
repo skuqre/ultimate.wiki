@@ -1,6 +1,6 @@
 Applying filters are done through triggers in the timeline.
 
-Currently, there are three sub-groups of triggers:
+Currently, there are three sub-groups of filter triggers:
 - **Character**: These are prefixed with `Character Filter`. They are used to apply filters to characters.
 - **Prop**: These are prefixed with `Prop Filter`. They are used to apply filters to props.
 - **World / Background**: These are prefixed with `Filter` alone. They are used to apply filters to the world view or the background.
