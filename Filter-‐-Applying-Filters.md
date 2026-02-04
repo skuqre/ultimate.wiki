@@ -1,6 +1,9 @@
 Applying filters are done through triggers in the timeline.
 
-Currently, there are sub-groups of triggers: `Character`, `Prop`, and `World / Background`.
+Currently, there are three sub-groups of triggers:
+- **Character**: These are prefixed with `Character Filter`. They are used to apply filters to characters.
+- **Prop**: These are prefixed with `Prop Filter`. They are used to apply filters to props.
+- **World / Background**: These are prefixed with `Filter` alone. They are used to apply filters to the world view or the background.
 
 ## Available Filters
 
@@ -13,11 +16,13 @@ Currently, there are sub-groups of triggers: `Character`, `Prop`, and `World / B
 | [Hue Rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/hue-rotate) | Adjusts the hue of the object. Moreover, it rotates the hue. |
 | [Invert](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/invert) | Adjusts the object to invert all color. |
 | [Grayscale](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/grayscale) | Adjusts the object to lose all color. |
+| [Drop Shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/drop-shadow) | Apply a drop shadow effect to an object. Only available for **Character**s and **Prop**s. |
+| [Sepia](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/sepia) | Adjusts the object to sepia, giving it a warmer or browner color. |
 
 Clicking on the Filter's name will take you to the MDN documentation for further information.
 
 ## Setting Transition
 
-For filters, there is no way to set a duration for each trigger to transition to. Every filter shares a transition time, easing type, and easing direction.
+For filters, there is no way to set a duration for each trigger to transition to. Every filter **shares a transition time, easing type, and easing direction**.
 
 You can set the overall filter transition through the triggers that have `Set Transition` in their names.
