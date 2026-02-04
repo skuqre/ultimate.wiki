@@ -11,6 +11,7 @@
 - [Fancy Text](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text/)
 - [Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
 - [Special Blabla Names](/skuqre/ultimate/wiki/Dialogue-‐-Special-Blabla-Names/)
+- [Adding Audio](/skuqre/ultimate/wiki/Dialogue-‐-Adding-Audio/)
 
 ---
 
