@@ -61,17 +61,7 @@ The panel at the bottom left is the Dialogue Panel. This panel lists the Dialogu
 Press the "+" button beside the Dialogue header to add a new Dialogue Entry.
 
 The Edit Panel to the right of the Dialogue Panel will update with a drop-down that says "Type."<br>
-There are many different types. Typically, "Speech" is the most used type for characters to speak, but I'll list what each of them do here.
-
-| Type | Description |
-| ---- | ----------- |
-| Speech | Used for when **characters** speak. This is the most commonly used type. |
-| Choice | Used for when **you / the reader** speaks. In game, this is the Commander's dialogue. |
-| Narration | Used for when an **omnipresent being** describes what is happening. |
-| Monologue | Used for someone's **inner thoughts**. In game, this is commonly used when the Commander thinks to himself or when a character speaks to themself. |
-| Blabla Message | Used for when characters send a message in Blabla (the messenger app). Similar to "Speech" but in Blabla. |
-| Blabla Choice | Used for when **you / the reader** sends a message in Blabla. Similar to "Choice" but in Blabla. |
-| Blabla Thought | Used for when either an **omnipresent being** or **you / the reader** describes what is happening. |
+There are many different types. Typically, "Speech" is the most used type for characters to speak. *For more information about the other Dialogue Types, visit this page: https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Jumping*
 
 For simplicity, let's pick "Speech" for now.
 
