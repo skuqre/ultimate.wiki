@@ -61,7 +61,7 @@ The panel at the bottom left is the Dialogue Panel. This panel lists the Dialogu
 Press the "+" button beside the Dialogue header to add a new Dialogue Entry.
 
 The Edit Panel to the right of the Dialogue Panel will update with a drop-down that says "Type."<br>
-There are many different types. Typically, "Speech" is the most used type for characters to speak. *For more information about the other Dialogue Types, visit this page: https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Jumping*
+There are many different types. Typically, "Speech" is the most used type for characters to speak. *For more information about the other Dialogue Types, visit this page: https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Types*
 
 For simplicity, let's pick "Speech" for now.
 
