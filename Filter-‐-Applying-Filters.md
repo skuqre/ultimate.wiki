@@ -1,5 +1,7 @@
 Applying filters are done through triggers in the timeline.
 
+<img alt="image" src="https://github.com/user-attachments/assets/fbd854a9-cbc1-4121-9b8e-22bb37c72e27" />
+
 Currently, there are three sub-groups of filter triggers:
 - **Character**: These are prefixed with `Character Filter`. They are used to apply filters to characters.
 - **Prop**: These are prefixed with `Prop Filter`. They are used to apply filters to props.
