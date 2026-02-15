@@ -96,3 +96,20 @@ Make your text glow.
 - **Y Offset** (`y`): The vertical offset of the shadow from the text.
 - **Blur Amount** (`b`): The blur factor of the glow. Higher means blurrier.
 - **Color** (`c`): The color of the glow. Can be any CSS-parsable color value (HEX code, `rgba()`, `rgb()`, etc.).
+
+## Transform
+
+```html
+<tf t="translate(90px, -30px) perspective(400px) rotateX(30deg) rotateY(-30deg) scaleX(2) scale(2)">WHAT?!</tf>
+```
+<img width="455" height="74" alt="image" src="https://github.com/user-attachments/assets/77c1f866-fc43-48aa-b31c-7c03694041d4" />
+
+Transform your text in many different ways through CSS.
+
+- **CSS Transform Value** (`t`): The CSS transform value, as if you're doing `transform: <value>` in CSS.
+
+This is an **advanced** Fancy Text tag. This touches more on CSS, so there is available documentation here:
+
+- https://www.w3schools.com/css/css3_2dtransforms.asp
+- https://www.w3schools.com/css/css3_3dtransforms.asp
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform
