@@ -22,7 +22,7 @@ Text encased in Fancy Text tags have a weird quirk where it will wrap according 
 ```html
 It sucks when fancy words just out of nowhere <wh>break!</wh>
 ```
-<img width="568" height="143" alt="image" src="https://github.com/user-attachments/assets/54eddaae-5989-44cf-91fb-a05ca79fd2c8" />
+<img alt="image" src="https://github.com/user-attachments/assets/54eddaae-5989-44cf-91fb-a05ca79fd2c8" />
 
 To fix this, manually add line breaks to the content to fix the broken text. This is a quirk of CSS not being able to transform characters that are `inline`, so the letters inside these tags are made into `inline-block` instead.
 
@@ -30,7 +30,7 @@ To fix this, manually add line breaks to the content to fix the broken text. Thi
 It sucks when fancy words just out of nowhere
 <wh>break!</wh>
 ```
-<img width="568" height="143" alt="image" src="https://github.com/user-attachments/assets/91d67e21-9ecb-4713-bd60-3e5527976de8" />
+<img alt="image" src="https://github.com/user-attachments/assets/91d67e21-9ecb-4713-bd60-3e5527976de8" />
 
 ---
 
@@ -64,7 +64,7 @@ Make your text shake fast and quick.
 ```html
 <cl c="#ff0000">I'm red now.</cl>
 ```
-<img width="425" height="60" alt="9eeQSlZqyz" src="https://github.com/user-attachments/assets/b6574f8b-4f18-4993-a2fc-7aebe3988c1d" />
+<img alt="9eeQSlZqyz" src="https://github.com/user-attachments/assets/b6574f8b-4f18-4993-a2fc-7aebe3988c1d" />
 
 Make your text a different color.
 - **Color** (`c`): The color of the text. Can be any CSS-parsable color value (HEX code, `rgba()`, `rgb()`, etc.).
@@ -88,7 +88,7 @@ Make your text whirl in a circle.
 ```html
 <gl x="0" y="0" b="4" c="#ff0000">I glow red now.</gl>
 ```
-<img width="425" height="60" alt="image" src="https://github.com/user-attachments/assets/ba0a5b95-1ddf-4a43-ad53-2af4ca8c4760" />
+<img alt="image" src="https://github.com/user-attachments/assets/ba0a5b95-1ddf-4a43-ad53-2af4ca8c4760" />
 
 Make your text glow.
 
@@ -102,7 +102,7 @@ Make your text glow.
 ```html
 <tf t="translate(90px, -30px) perspective(400px) rotateX(30deg) rotateY(-30deg) scaleX(2) scale(2)">WHAT?!</tf>
 ```
-<img width="455" height="74" alt="image" src="https://github.com/user-attachments/assets/77c1f866-fc43-48aa-b31c-7c03694041d4" />
+<img alt="image" src="https://github.com/user-attachments/assets/77c1f866-fc43-48aa-b31c-7c03694041d4" />
 
 Transform your text in many different ways through CSS.
 

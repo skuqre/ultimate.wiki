@@ -7,9 +7,9 @@ I'm sure you're <b>bold</b> enough to even think about <i>doing this</i>.
 ```
 > I'm sure you're **bold** enough to even think about *doing this*.
 
-<img width="465" height="214" alt="image" src="https://github.com/user-attachments/assets/1be59e73-daa0-4d3b-8420-c38980e74a13" />
+<img alt="image" src="https://github.com/user-attachments/assets/1be59e73-daa0-4d3b-8420-c38980e74a13" />
 
-<img width="895" height="108" alt="image" src="https://github.com/user-attachments/assets/1e1267da-b82e-44f0-a55b-32d4cd348445" />
+<img alt="image" src="https://github.com/user-attachments/assets/1e1267da-b82e-44f0-a55b-32d4cd348445" />
 
 ---
 
