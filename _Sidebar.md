@@ -2,6 +2,7 @@
 
 - [Welcome!](/skuqre/ultimate/wiki/)
 - [Getting Started / Basic Flow](/skuqre/ultimate/wiki/Getting-Started/)
+- [Where do I get BGMs, Event CGs, and the other stuff?](/skuqre/ultimate/wiki/Resources/)
 
 ---
 
