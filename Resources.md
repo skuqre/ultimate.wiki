@@ -21,7 +21,7 @@ Here are some commonly used sound effects (suggestions welcome!):
 
 To load songs from NKAS Jukebox to USC:
 1. Search for a song you'd like. If you're looking for a specific mood, maybe the Curated Albums in the bottom can help you out!
-2. Press the second chain icon (appears when you hover your mouse over a song), which allows you to copy the Audio File URL the Jukebox fetches to load in.
+2. Press the second chain icon (appears when you hover your mouse over a song), which allows you to copy the Audio File URL the Jukebox fetches to load in.<br>
    <img alt="image" src="https://github.com/user-attachments/assets/c0227e93-dd97-4f25-9d31-7bc47916b755" />
 3. Press "Load from URL" in USC, and paste the copied link in the popup that shows up.
 4. It should load immediately.
