@@ -2,6 +2,11 @@ How does the basic flow of making a Scenario go?
 
 Well, if you have a story in mind, you can get started immediately.
 
+> [!NOTE]
+> You are able to play an interactive version of this tutorial through USC by pressing `CTRL`+`SHIFT`+`T`.
+>
+> Duly note, the tutorial will work better on a new file, so just reopen USC before triggering the tutorial.
+
 ## Adding Characters
 The panel at the top left is the Character Panel. This panel lists the characters in the Scenario.
 
