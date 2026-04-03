@@ -19,13 +19,13 @@
 - [Dialogue Types](/skuqre/ultimate/wiki/Dialogue-‐-Types/)
 - [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
 - [Special Blabla Names](/skuqre/ultimate/wiki/Dialogue-‐-Special-Blabla-Names/)
-- [Adding Audio](/skuqre/ultimate/wiki/Dialogue-‐-Adding-Audio/)
 
 ---
 
 ### Editing
 
 - [Applying Filters](/skuqre/ultimate/wiki/Editing-‐-Applying-Filters/)
+- [Doing Audio](/skuqre/ultimate/wiki/Editing-%E2%80%90-Doing-Audio)
 
 ---
 
