@@ -5,11 +5,12 @@ You can add simple text formatting tags to add emphasis or style to your dialogu
 ```html
 I'm sure you're <b>bold</b> enough to even think about <i>doing this</i>.
 ```
-> I'm sure you're **bold** enough to even think about *doing this*.
-
-<img alt="image" src="https://github.com/user-attachments/assets/1be59e73-daa0-4d3b-8420-c38980e74a13" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/1e1267da-b82e-44f0-a55b-32d4cd348445" />
+<table>
+<tr>
+<td><img alt="image" src="https://github.com/user-attachments/assets/71b8d8d1-a017-4106-9a4f-13ad6ff93dcb" /></td>
+<td><img alt="image" src="https://github.com/user-attachments/assets/91c2d55d-7c7d-4e59-bba9-c17fed6c5ada" /></td>
+</tr>
+</table>
 
 ---
 
@@ -17,7 +18,13 @@ I'm sure you're <b>bold</b> enough to even think about <i>doing this</i>.
 ```html
 <b>This text will be bold.</b>
 ```
-> **This text will be bold.**
+
+<table>
+<tr>
+<td><img alt="image" src="https://github.com/user-attachments/assets/71b62540-1b8f-4592-a320-54aa3909fc57" /></td>
+<td><img alt="image" src="https://github.com/user-attachments/assets/9714e0f5-5ee3-4b70-aaeb-00aaaa598bef" /></td>
+</tr>
+</table>
 
 Make parts of text **bolder**. Sometimes to dictate emphasis or seriousness.
 
@@ -25,7 +32,16 @@ Make parts of text **bolder**. Sometimes to dictate emphasis or seriousness.
 ```html
 <i>This text will be italic.</i>
 ```
-> *This text will be italic.*
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/8331dc2b-36fd-4abc-93c6-02dd44eb6f14" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/9c6a9864-9d7c-4e77-9b9e-306af5220289" />
+</td>
+</tr>
+</table>
 
 Make parts of text be *slanted slightly*.
 
@@ -33,7 +49,16 @@ Make parts of text be *slanted slightly*.
 ```html
 <u>This text will be underlined.</u>
 ```
-> <u>This text will be underlined.</u>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/6cc9279e-aed6-4ae6-8cff-6b429c4d6ed2" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/5ce54540-ed0c-44e3-aaf2-ee99f64b9e08" />
+</td>
+</tr>
+</table>
 
 Make parts of text have a line under them. 
 
@@ -41,7 +66,16 @@ Make parts of text have a line under them.
 ```html
 <s>This text will be strikethroughed.</s>
 ```
-> <s>This text will be strikethroughed.</s>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/235d015f-8415-4ac2-95ab-da4e55a7e795" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/2c12b4d0-401f-4d18-8ccb-447365fb1065" />
+</td>
+</tr>
+</table>
 
 Make parts of text have a line striking through them. 
 
@@ -51,34 +85,88 @@ Make parts of text have a line striking through them.
 ```html
 <h1>This text will be biggest.</h1>
 ```
-> <h1>This text will be biggest.</h1>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/fd507efc-e1dc-496f-b1bc-88725ad9cdf2" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/998679e9-8cb3-46c2-a59a-fd2d4a53c2ba" />
+</td>
+</tr>
+</table>
 
 ## Header 2
 ```html
 <h2>This text will be bigger.</h2>
 ```
-> <h2>This text will be bigger.</h2>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/0c19b3e3-55c6-4356-a6c3-d12e3f0eb47a" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/92c0995f-674c-4813-9d7e-9ac26b7becb2" />
+</td>
+</tr>
+</table>
 
 ## Header 3
 ```html
 <h3>This text will be big.</h3>
 ```
-> <h3>This text will be big.</h3>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/f0e1e12d-4ff4-4ab6-a817-b7011caa95bd" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/cc1ba2cf-662a-41b9-8041-2929746bf900" />
+</td>
+</tr>
+</table>
 
 ## Header 4
 ```html
 <h4>This text will be small.</h4>
 ```
-> <h4>This text will be small.</h4>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/6212bfa3-8f7b-47d6-a3ac-0fcde0e43f96" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/61d42e3d-134f-4cad-99dc-8288bd5e6add" />
+</td>
+</tr>
+</table>
 
 ## Header 5
 ```html
 <h5>This text will be smaller.</h5>
 ```
-> <h5>This text will be smaller.</h5>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/5e91d406-0a46-446c-9ffe-4dd9060b9083" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/2c03ca9b-202d-46a6-9776-6da87933e103" />
+</td>
+</tr>
+</table>
 
 ## Header 6
 ```html
 <h6>This text will be smallest.</h6>
 ```
-> <h6>This text will be smallest.</h6>
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/fc60ecbb-d828-44c5-9ad4-c8fcd2057e22" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/5dfa15b8-824e-40e3-930f-b929c57e9ab8" />
+</td>
+</tr>
+</table>
