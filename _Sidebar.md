@@ -1,8 +1,8 @@
 ### Home
 
 - [Welcome!](/skuqre/ultimate/wiki/)
-- [Getting Started / Basic Flow](/skuqre/ultimate/wiki/Getting-Started/)
-- [Where do I get Backgrounds, BGMs, Event CGs, and the other stuff?](/skuqre/ultimate/wiki/Resources/)
+- [Getting Started](/skuqre/ultimate/wiki/Getting-Started/)
+- [Where do I get Backgrounds, BGMs, SFX, Event CGs, and the like?](/skuqre/ultimate/wiki/Resources/)
 
 ---
 
