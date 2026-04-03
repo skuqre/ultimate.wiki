@@ -9,7 +9,7 @@
 ### Dialogue
 
 - [Simple Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Simple-Text-Formatting/)
-- [Fancy Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text/)
+- [Fancy Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting/)
   - [`<wv>` Wave](https://github.com/skuqre/ultimate/wiki/Dialogue-%E2%80%90-Fancy-Text#wave)
   - [`<sh>` Shake](https://github.com/skuqre/ultimate/wiki/Dialogue-%E2%80%90-Fancy-Text#shake)
   - [`<cl>` Color](https://github.com/skuqre/ultimate/wiki/Dialogue-%E2%80%90-Fancy-Text#color)
