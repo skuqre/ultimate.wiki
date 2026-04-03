@@ -19,13 +19,13 @@ Choice Jumping refers to the jumping from a Choice selection to a different entr
 </tr>
 <tr>
 <td>
-We want to make the Choices in the entry highlighted in green to jump to the right outcomes, which can be set with the Eyedropper button (highlighted with green below).
+We want to make the Choices in the entry highlighted in green to jump to the right outcomes.
 <br>
 <img alt="image" src="https://github.com/user-attachments/assets/2cda21cf-01be-4ffc-8422-69e102451535" />
 <br>
-To change the entry to where the Choice will jump to when selected, click the Eyedropper button for a choice, then click the entry you want the Choice to jump to in the Dialogue Panel.
-<br><br>
-Once that is set, the Scenario will jump to the entries the arrows in the image are pointing to when the choices are selected while presenting. "Right Answer Start" is of index 1 in the entire Scenario, and "Wrong Answer Start" is of index 4 in the entire Scenario. <i>To get this index from your head, count every Dialogue Entry from the top, but start from 0 instead of 1.</i>
+Click the Eyedropper button (highlighted in green in the image above) then click an entry in the Dialogue Panel to change the entry the Choice is going to jump to.<br>
+"Right Answer Start" is of index 1 and "Wrong Answer Start" is of index 4.
+
 </td>
 <td>
 <img alt="image" src="https://github.com/user-attachments/assets/bdf27a4b-a291-4ba1-94f4-766973cb43b1" />
