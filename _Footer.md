@@ -5,5 +5,6 @@
 </p>
 
 <p align="center">
-<i>This project is free for everyone to use and is only available on <a href="https://skuqre.itch.io/ultimate-scenario-creator/" target="_blank">itch.io</a>. If you downloaded USC in a place other than <code>skuqre.itch.io</code>, and/or paid for it, it's illegitimate!</i>
+<i>This project is free for everyone to use and is only available on <a href="https://skuqre.itch.io/ultimate-scenario-creator/" target="_blank">skuqre.itch.io</a>.<br>
+<b>If you downloaded USC in a place other than <a href="https://skuqre.itch.io/ultimate-scenario-creator/" target="_blank"><code>skuqre.itch.io</code></a>, and/or paid for it, it's illegitimate!</b></i>
 </p>
