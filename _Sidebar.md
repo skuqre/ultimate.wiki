@@ -23,9 +23,9 @@
 
 ---
 
-### Filters
+### Editing
 
-- [Applying Filters](/skuqre/ultimate/wiki/Filter-‐-Applying-Filters/)
+- [Applying Filters](/skuqre/ultimate/wiki/Editing-‐-Applying-Filters/)
 
 ---
 
