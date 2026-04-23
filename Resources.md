@@ -30,4 +30,4 @@
 
   You can also just test if the link works by simply opening the link in a new tab in your browser. If it loads with an audio player, the link works. Otherwise, it will say "File not found".
 
-  *If you're wondering about audio quality, these files are extracted as WAV, converted to 128kbps MP3 for storage.*
+  *If you're wondering about audio quality, these files are extracted as WAV, converted to 320kbps MP3 for storage. Some files may be 128kbps.*
