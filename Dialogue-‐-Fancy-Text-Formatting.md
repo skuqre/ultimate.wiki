@@ -1,5 +1,22 @@
+## Introduction
+<table align="right">
+<td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#example-usage">Example Usage</a></li>
+<li><a href="#caveats">Caveats</a></li>
+<li><a href="#wave"><code>&lt;wv&gt;</code> Wave</a></li>
+<li><a href="#shake"><code>&lt;sh&gt;</code> Shake</a></li>
+<li><a href="#color"><code>&lt;cl&gt;</code> Color</a></li>
+<li><a href="#whirl"><code>&lt;wh&gt;</code> Whirl</a></li>
+<li><a href="#glow"><code>&lt;gl&gt;</code> Glow</a></li>
+<li><a href="#transform"><code>&lt;tf&gt;</code> Transform</a></li>
+</ul>
+</td>
+</table>
 If you want to accentuate better in dialogue, certain styles of fancy text is possible. Do note that these effects do not apply in certain areas like the Log menu.
-
+<br><br><br><br><br><br><br><br><br>
 
 ## Example Usage
 ```html
