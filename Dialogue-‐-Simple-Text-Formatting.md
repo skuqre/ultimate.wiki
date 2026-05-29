@@ -1,4 +1,24 @@
-You can add simple text formatting tags to add emphasis or style to your dialogue. Do note that the custom styles can only apply to certain areas of the interface.
+## Introduction
+<table align="right"><tr><td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#example-usage">Example Usage</a></li>
+<li><a href="#bold"><code>&lt;b&gt;</code> Bold</a></li>
+<li><a href="#italic"><code>&lt;i&gt;</code> Italic</a></li>
+<li><a href="#underlined"><code>&lt;u&gt;</code> Underlined</a></li>
+<li><a href="#strikethrough"><code>&lt;s&gt;</code> Strikethrough</a></li>
+<li><a href="#header-1"><code>&lt;h1&gt;</code> Header 1</a></li>
+<li><a href="#header-2"><code>&lt;h2&gt;</code> Header 2</a></li>
+<li><a href="#header-3"><code>&lt;h3&gt;</code> Header 3</a></li>
+<li><a href="#header-4"><code>&lt;h4&gt;</code> Header 4</a></li>
+<li><a href="#header-5"><code>&lt;h5&gt;</code> Header 5</a></li>
+<li><a href="#header-6"><code>&lt;h6&gt;</code> Header 6</a></li>
+</ul>
+</td></tr></table>
+You can add simple text formatting tags to add emphasis or style to your dialogue. Do note that the custom styles can only apply to certain areas of the 
+interface.
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ## Example Usage
 
