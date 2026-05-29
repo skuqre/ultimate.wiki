@@ -1,143 +1,161 @@
-How does the basic flow of making a Scenario go?
+## Introduction
+<table align="right"><tr><td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#adding-characters">Adding Characters</a></li>
+<li><a href="#adding-dialogue">Adding Dialogue</a></li>
+<li><a href="#saving-and-loading">Saving and Loading</a></li>
+<li><a href="#adding-color-extra">Adding Color (EXTRA)</a></li>
+</ul>
+</td></tr></table>
 
-Well, if you have a story in mind, you can get started immediately.
+Welcome to the Ultimate Scenario Creator (USC)! If you're aiming to tell your story, make something funny, or make something for yourself, then the Ultimate Scenario Creator is one of the right tools for that!
+
+The Ultimate Scenario Creator is a powerful... Forget it, you already know what it can do. However, how exactly do you make a basic scenario? The flow with this app, the kinks, all that stuff? If you have a story in mind, we can get started immediately!
 
 > [!NOTE]
-> You are able to play an interactive version of this tutorial through USC by pressing `CTRL`+`SHIFT`+`T`.
->
-> Duly note, the tutorial will work better on a new file, so just reopen USC before triggering the tutorial.
+> An interactive version of this tutorial is available through USC. You can access it by launching USC for the first time, or by pressing `CTRL`+`SHIFT`+`T`. Einkk will guide you through a somewhat similar tutorial.
 
 ## Adding Characters
-The panel at the top left is the Character Panel. This panel lists the characters in the Scenario.
-
-Press the "+" button beside the Character header to add a new Character.
-
-<img alt="image" src="https://github.com/user-attachments/assets/bcb487ca-b486-4ca1-86bc-e777c0fdca0a" />
-
-It will open up a menu that gives you two choices: **Look through NKAS**, or **Locally loaded files**.
-- **Look through NKAS** will allow you to search through the [NKAS viewer](https://nkas.pages.dev/viewer/)'s available models and add them straight into the Scenario. Just search for the character you want, then press the "+" button beside them.
-  - A caveat of this is that an **internet connection is required to load in your scenario**.
-- **Locally loaded files** will allow you to load your own Spine models and add them to your Scenario. 
-  - When sharing your scenario to others, **they also need to load in your custom spine models**.
-<details>
-<summary><b>If you're going through "Locally loaded files", click me because this requires some additional steps.</b></summary>
-<ol>
-<li>Click on "Load new model."</li>
-<li>
-Select the three or more files that comprise your custom Spine model.<br>
-<b>These must be named the same, and must have the following</b>:
-<ul>
-<li>One <code>.skel</code> file</li>
-<li>One <code>.atlas</code> file</li>
-<li>At least one <code>.png</code>; or all of the <code>.png</code> files mentioned in the <code>.atlas</code> file</li>
-</ul>
-</li>
-<li>Once the model loads in, it will take the name of your file as the name. You can press on the "+" button to add your custom model in.</li>
-</ol>
-If you'd like to change the name of your model after loading it in, click on "Open Folder" next time you press "Locally loaded files" and rename the folder. You may need to refresh the list with the button to the right of the search bar.
-</details>
-
-Once you see your character in the little viewport on the top right, you've loaded in your character properly. Next is we want to position them right.
-
-Select your character by clicking on it in the Character Panel. When it has a green border, that means it's selected. The Inspector Panel to the right of the Character Panel will update as well.
-
-While having a character selected, the Inspector Panel will allow you to change the character's initial position, scale, rotate, and opacity. Modify these values until you feel they look right.
-
-<img alt="image" src="https://github.com/user-attachments/assets/f7282bf8-15e3-4c6d-8548-4fa8ac5ee1ca" />
-
-There are composition guides available if you need help in positioning the character. The toggles for them are located on the top left of the viewport.
-
-<img alt="image" src="https://github.com/user-attachments/assets/941ba493-98d3-4d46-80df-f2e1edacb2db" />
-
-If you've now finished changing them to your liking, we can now move on and add dialogue for them to speak.
-
-
-<details>
-<summary><b>Did you load a custom model that has a talking animation?</b></summary>
-<p>
-If your custom model <b>does not</b> have the animations <code>talk_start</code> and <code>talk_end</code>, it is <b>highly recommended</b> you set the correct animations through the "Talk Start Animation" and "Talk End Animation" drop-downs.
+<p align="center">
+<img alt="Character Panel Header" width="400" src="https://github.com/user-attachments/assets/183a0a2d-8c4e-4fc3-a528-f6085a1c66ca" />
 </p>
-<img alt="image" src="https://github.com/user-attachments/assets/2546bd62-3b2a-4786-8ef2-4dc18329b0e9" />
-</details>
+
+Characters can be added to the Character Panel on the top left. Click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9c3a254d-2c19-49b8-bd06-cc8b7f141232" /> button to add a new character.
+
+Clicking the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9c3a254d-2c19-49b8-bd06-cc8b7f141232" /> button will provide you with three options: "Look through NKAS" and "Locally loaded files".
+- **Look through NKAS** makes you search through the [NKAS Viewer](https://nkas.pages.dev/viewer/)'s list for your characters.
+  - If you want only official characters, then you're gonna be better sifting through the NKAS Viewer's list.
+- **Locally loaded files** makes you search through your local files. You're gonna need to load them first through that menu by pressing "Load new model". 
+  - Assuming you have a `.atlas`, `.skel`, and atleast one `.png` that is listed in the `.atlas` file, you can load it in.
+  - You can load in modded characters, edited characters, and more through this option as well.
+
+For this tutorial, let's pick "Look through NKAS". You will then see a new menu that lists all the available characters in the NKAS Viewer's list.
+
+<p align="center">
+<img alt="NKAS Viewer's list" width="800" src="https://github.com/user-attachments/assets/b7d989d1-2e1c-4760-bc60-7b32311769e1?t=1" />
+</p>
+
+If you want to be consistent with this tutorial, search for Einkk and click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9c3a254d-2c19-49b8-bd06-cc8b7f141232" /> button on Einkk. If not, that's okay too... But I'll refer to the character I'll be messing with as Einkk.
+
+Once you see a "✓" appear, you are free to press the Reload button on the bottom right of the menu.
+
+<p align="center">
+<img alt="Einkk added" width="800" src="https://github.com/user-attachments/assets/2d68c3d7-263e-4dad-bd00-f1dfd5a34771?t=1" />
+</p>
+
+Great! Looks like Einkk is added in. Though, she looks a little off on the view, doesn't she? Let's see what the panel on the top right can do! Click the little fullscreen button at the bottom right of that top left panel to zoom in.
+
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/1dbfd81d-bc33-4577-a697-e94b608249de?t=1" />
+</p>
+
+This is the **viewport**, where everything in the Scenario happens. On the top left of the viewport are some important buttons, too.
+| Button | Description |
+| :----: | ----------- |
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/2722a54e-bf91-4625-b360-babbb32c5aec" /> | Toggles a Rule of Thirds guide to easily position characters and props in your Scenario |
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/98cbed40-145a-4716-a2fe-6493a52bb90f" /> | Toggles a Center guide for easier positioning in the middle. This and the Rule of Thirds guide are not mutually exclusive, and you can toggle both at anytime. |
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/b75d5dde-a17d-48db-bf01-571b87e0d969" /> | This allows you to move the current character selected through the viewport itself with your mouse. |
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/0252a601-1611-431d-a38b-5f3fbef755b7" /> | This allows you to change the size of the current character selected through the viewport itself with your mouse wheel (while having the mouse down on the character) |
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/5c7ae5d7-a690-42c0-b85e-09169a8f7ded" /> | Preview fades *(not important right now)*. |
+
+Toggle these buttons to properly position Einkk in the viewport. Normally, I would toggle first 4 buttons, but I'll let you do what you can here so that you can figure it out on your own as well.
+
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/027ed862-ce80-4c0d-b77c-2eb0194bd521" />
+</p>
+
+Once you feel that you are satisfied with how you've positioned Einkk, you can now toggle off the buttons you've toggled on for a clearer viewport, and click the little fullscreen button on the bottom right of the viewport to zoom out.
+
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/168360b8-3af7-4558-982e-aa9b1f7b694c" />
+</p>
+
+Now that we're finally back at the interface, let's take a look at the Dialogue Panel on the bottom left.
 
 ## Adding Dialogue
-The panel at the bottom left is the Dialogue Panel. This panel lists the Dialogue Entries in the Scenario.
+<p align="center">
+<img alt="image" width="400" src="https://github.com/user-attachments/assets/56eec013-7b63-4947-b4e7-e4990684fd67" />
+</p>
 
-Press the "+" button beside the Dialogue header to add a new Dialogue Entry.
+Let's add some Dialogue in! Click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9c3a254d-2c19-49b8-bd06-cc8b7f141232" /> button to add a Dialogue Entry.
 
-The Edit Panel to the right of the Dialogue Panel will update with a drop-down that says "Type."<br>
-There are many different types. Typically, "Speech" is the most used type for characters to speak. *For more information about the other Dialogue Types, visit this page: https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Types*
+Once you click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9c3a254d-2c19-49b8-bd06-cc8b7f141232" /> button, you will see the Edit Panel to the right of the Dialogue Panel get changed with a dropdown labelled "Type".
 
-For simplicity, let's pick "Speech" for now.
+Well, I want to make Einkk talk here, so click on that dropdown and select "Speech".
 
-Going down, there'll be a sleuth of new fields to use, but let's look at the most basic stuff for now.
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/aed8b118-aec6-41d5-a6c9-6623964843d1" />
+</p>
 
-### Character
+There's a lot of options here, but I'll only make you change what is important.
 
-<img alt="image" src="https://github.com/user-attachments/assets/1eaa6bf7-87ec-4364-b01d-6b6579816e75" />
+The **Character** dropdown allows you to select which character will actually say the Dialogue you're about to put in. Click on that and select Einkk, the only character I have here.
 
-This part is where most stuff with Characters are handled.
-- **Character**: This allows you to select the character that will speak. Select the character you just added so that they can do their talking animations (`talk_start` and `talk_end`) while the dialogue types in.
-- **Expression**: What the character you selected's expression will be when the dialogue types in. "Match initial expression" allows you to quickly set it to the initial animation from the Inspector Panel.
-- **Play Animation**: If you want the character to play an animation when the dialogue types in. This is most commonly used when a character does their tap animation in a Scenario.
-- **Loop Animation**: If you want the animation in Play Animation to loop.
+Now, scroll down a little bit in the Edit Panel to meet the important area -- the **Name** field and the **Content** field.
 
-### Dialogue
+<p align="center">
+<img alt="image" width="400" src="https://github.com/user-attachments/assets/6af49d1c-461e-4ce1-9f2e-d734e56fe6ff" />
+</p>
 
-<img alt="image" src="https://github.com/user-attachments/assets/059ea701-6f0b-46df-9616-6160961f1b8a" />
+<img align="right" alt="image" src="https://github.com/user-attachments/assets/c7214187-90c9-42ca-8e5c-d1ce6e055966" />
+The <b>Name</b> field allows you to type in the name of the character that is talking. There are cases where you want the character's name to be different from the character itself, right? So you have to manually type it in. I'll type in "Einkk" here, since I want to make her say something.
+<br><br>
+<img align="left" alt="image" src="https://github.com/user-attachments/assets/cdfdea5e-f2a1-49c7-8dab-9ea5bba253f1" />
+The <b>Content</b> field allows you to type in what the name you put will say. I'm gonna put in "I'm here too, Sweetie!", but you can type in whatever you want here. Like, literally anything. Type in whatever you want. The world is your oyster.
+<br><br><br>
+Let's see our results...
 
-This part is where the actual Dialogue stuff is in.
-- **Name**: Who says this dialogue?
-- **Content**: What is being said in this dialogue?
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/28049dbe-2980-40f9-8d55-2d7ff2ca9ed2" />
+</p>
 
-Just write what you want in both of these fields, and then it'll be all gravy.
+Well done! Now, let's present with the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/fe724a39-25e3-4142-b0fe-672b7a2a75ca" /> Present button located at the top left of the Timeline panel, which at the bottom right of the interface.
 
-<img alt="image" src="https://github.com/user-attachments/assets/39157942-dd8b-474a-a170-c21815228cc3" />
+<p align="center">
+<img alt="image" width="800" src="https://github.com/user-attachments/assets/a4c745a6-b4cb-4210-b4a8-e8a4d32a90fd" />
+</p>
 
-**Now you've added a character and a dialogue entry to the Scenario!**
+Once you see her move her mouth while the "I'm here too, Sweetie!" or whatever you typed in typed out in the interface, you're done!
 
-### Playing the Scenario
+## Saving and Loading
+<p align="center">
+<img alt="image" width="400" alt="image" src="https://github.com/user-attachments/assets/d8fef4fd-75a7-493d-a19e-3aac14f12f92" />
+</p>
 
-<img alt="image" src="https://github.com/user-attachments/assets/ef48149e-1f51-473d-89a1-c5488091a255" />
+Click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/149c7777-7656-4cfd-bcce-1b33279f44cf" /> Save button to save to your PC. Otherwise, click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9edf8621-39a3-4362-8b90-a301e907e105" /> Load button to load a Scenario (`.scn`) file. The respective keybinds for these buttons are `CTRL`+`S` and `CTRL`+`O` respectively.
 
-Just press this button on the bottom left of the viewport to view the scenario as if it's in the game.
+> [!IMPORTANT]
+> Be careful of loading Scenario files from people you do not trust.
 
-<img alt="image" src="https://github.com/user-attachments/assets/a645c7a2-558a-44b2-8045-7a0cd0fb766d" />
+## Adding Color (EXTRA)
+You may have noticed that the little bar on the character's name is not colored to Einkk's "accent" color. Let's fix that by adding a Color Definition for Einkk!
 
-### Saving and Loading Scenarios
+If you're not in the main interface, click again to exit the Scenario presentation (assuming you've only added one Dialogue Entry), or click on the Skip button on the top right to get back immediately. Look back at the Character Panel and you may notice a <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/7dc4a1d9-a2b1-45c6-88b1-9913ffb0a190" /> Color Definitions button on there. Click on that to open up a new interface.
 
-To save Scenarios, press this button in the Inspector Panel. The keybind `CTRL` + `S` works as well.
+<p align="center">
+<img alt="image" width="400" src="https://github.com/user-attachments/assets/15ad8710-1d99-4e44-a567-4d86585cecfd" />
+</p>
 
-<img alt="image" src="https://github.com/user-attachments/assets/e27fd224-9770-4b8e-8f3c-3f11809f153c" />
+Here, you can define colors for specific names in the Scenario. Let's add in a new definition.
 
-To load Scenarios, press this button in the Inspector Panel. The keybind for this is `CTRL` + `O`.
+<p align="center">
+<img alt="image" width="400" src="https://github.com/user-attachments/assets/e652db7b-90a9-44db-baab-67f475fe6fa2" />
+</p>
 
-<img alt="image" src="https://github.com/user-attachments/assets/6332ac56-894f-4ff8-a0c7-39db26d13aed" />
+You can edit the part that says "New Color Definition" and change it to the name of the character. Since I have Einkk here, I'll change it to Einkk.
 
-### (EXTRA) Adding Color to the Dialogue
+To the right of that field is a color picker. Since I have my own accent color for Einkk (`#c2cfa1`), I'll be putting that in as well.
 
-You may have noticed that the strip beside the character's name in the viewport is not colored to the Character.
+<p align="center">
+<img alt="image" width="400" src="https://github.com/user-attachments/assets/d92a88b0-a18d-4748-945f-805aa6de35dd" />
+</p>
 
-Common behavior in the game is that most NPCs have this colored to white and playable characters have it colored to their theming. *But what if you want the NPC to have a colored strip?*
+Click on "Save" to save your changes.
 
-A button in the Character Panel's header allows you to define what names have what color. Click the palette button.
+With that set up, you will notice that some parts of the interface have changed with the color you have defined. It's all done and set from here!
 
-<img alt="image" src="https://github.com/user-attachments/assets/e4dc51cd-0ddc-4f08-8790-50bd4ef596ad" />
-
-This opens up the Color Definitions menu.
-
-<img alt="image" src="https://github.com/user-attachments/assets/fd39836e-276a-4cd4-9e95-c4d5adbbb20f" />
-
-Let's add a new definition by clicking on "Add new definition."
-
-<img alt="image" src="https://github.com/user-attachments/assets/880761b6-e635-475a-84f6-4351c158e466" />
-
-You can change the part with "New Color Definition" to the name of the character you want to have a colored strip. I have Einkk in my list, so I'll change it to Einkk.
-
-The white square beside it is the actual color. Clicking on it will open up a color picker. I have my own color for Einkk (`#c2cfa1`), so I'll be setting mine to that.
-
-<img alt="image" src="https://github.com/user-attachments/assets/3723b4e1-e934-4118-a3af-192bdc88f8e2" />
-
-Press "Save" to save your changes.
-
-... and done! You can notice that some parts of the interface change to the color you've set, assuming the names are the same. But, now that you have defined a color for that name, the color strip beside the character name have changed colors.
+| Scenario Presentation | Main Interface |
+| :-------------------: | :------------: |
+| <img alt="image" src="https://github.com/user-attachments/assets/277d73d4-6502-40ef-b2c4-5cc005ba0d36?t=3" /> | <img alt="image" src="https://github.com/user-attachments/assets/e3c5196a-f1d9-4e45-8146-45c721c8fce1?t=3" /> |
