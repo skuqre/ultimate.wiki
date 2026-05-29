@@ -1,8 +1,18 @@
+## Introduction
+<table align="right"><tr><td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#choice-jumping">Choice Jumping</a></li>
+<li><a href="#entry-jumping">Entry Jumping</a></li>
+</ul>
+</td></tr></table>
+
 In the game, the whole dialogue system is linear. That means, in a simple dialogue, it just goes from start to end.
 
 But what if you want to have branching choices, like Advise sessions where the answer from a choice has a purpose?
 
----
+<br>
 
 ## Choice Jumping
 
