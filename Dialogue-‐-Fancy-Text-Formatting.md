@@ -1,6 +1,5 @@
 ## Introduction
-<table align="right">
-<td>
+<table align="right"><tr><td>
 <b>Table of Contents</b>
 <ul>
 <li><a href="#introduction">Introduction</a></li>
@@ -13,8 +12,7 @@
 <li><a href="#glow"><code>&lt;gl&gt;</code> Glow</a></li>
 <li><a href="#transform"><code>&lt;tf&gt;</code> Transform</a></li>
 </ul>
-</td>
-</table>
+</td></tr></table>
 If you want to accentuate better in dialogue, certain styles of fancy text is possible. Do note that these effects do not apply in certain areas like the Log menu.
 <br><br><br><br><br><br><br><br><br>
 
