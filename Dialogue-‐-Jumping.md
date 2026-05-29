@@ -12,8 +12,6 @@ In the game, the whole dialogue system is linear. That means, in a simple dialog
 
 But what if you want to have branching choices, like Advise sessions where the answer from a choice has a purpose?
 
-<br>
-
 ## Choice Jumping
 
 Choice Jumping refers to the jumping from a Choice selection to a different entry. This allows you to create different outcomes from picking different choices.
