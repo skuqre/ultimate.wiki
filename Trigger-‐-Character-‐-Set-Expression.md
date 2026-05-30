@@ -1,9 +1,6 @@
-This trigger sets the expression of a character.
+Sets a character's expression immediately.
 
----
-
-### Character
-The character to set an expression to.
-
-### Expression
-The expression to set to.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| Character | `character` | - | The character to update. |
+| Expression | `expression` | - | The expression to set the character to. |

@@ -1,33 +1,12 @@
-This trigger moves a character to a set position or to a position from a prop's position.
+Moves a prop to a new position and/or rotation over time.
 
----
-
-### Prop
-The prop to move.
-
-### X
-Horizontal position.
-
-### Y
-Vertical position.
-
-### Angle
-Rotational position.
-
-### Position Mode
-How the system will use these values.
-- Absolute - Moves the prop's position to the X and Y coordinates.
-- Relative (default) - Moves the prop's position by X and Y units relative to the prop's current position.
-
-### Duration
-How long this trigger will last.
-
-### Easing Type
-How the prop will be moved. See https://easings.net/ for an idea as to how this works.<br>
-Sinusoidal is the default easing type.
-
-### Easing Direction
-How much the easing will affect the movement.
-- In - The easing effect occurs **at the start** of the trigger.
-- Out - The easing effect occurs **at the end** of the trigger.
-- In and Out (default) - The easing effect occurs **both at the start and the end** of the trigger.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| Prop | `prop` | - | The prop to move. |
+| X | `x` | `0` | Target horizontal position, in pixels. |
+| Y | `y` | `0` | Target vertical position, in pixels. |
+| Angle | `angle` | `0` | Target rotation, in degrees. |
+| Position Mode | `mode` | `relative` | `relative` offsets from the prop's current position; `absolute` moves to an exact position in the world. |
+| Duration | `duration` | `1.0` | How long the movement takes, in seconds. |
+| Easing Type | `easeType` | `Sinusoidal` | The easing curve to use for the movement. |
+| Easing Direction | `easeDirection` | `InOut` | Whether the easing applies at the start, end, or both. |

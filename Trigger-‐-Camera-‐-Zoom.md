@@ -1,19 +1,8 @@
-This trigger changes the zoom of the camera.
+Zooms the camera to a new scale over time.
 
----
-
-### Zoom
-The zoom for the camera to change to.
-
-### Duration
-How long this trigger will last.
-
-### Easing Type
-How the zoom will be eased. See https://easings.net/ for an idea as to how this works.<br>
-Sinusoidal is the default easing type.
-
-### Easing Direction
-How much the easing will affect the movement.
-- In - The easing effect occurs **at the start** of the trigger.
-- Out - The easing effect occurs **at the end** of the trigger.
-- In and Out (default) - The easing effect occurs **both at the start and the end** of the trigger.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| Zoom | `zoom` | `1.0` | Target zoom multiplier. `2.0` is twice the normal zoom. |
+| Duration | `duration` | `1.0` | How long the zoom takes, in seconds. |
+| Easing Type | `easeType` | `Sinusoidal` | The easing curve to use for the zoom. |
+| Easing Direction | `easeDirection` | `InOut` | Whether the easing applies at the start, end, or both. |

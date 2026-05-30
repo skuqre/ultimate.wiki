@@ -1,15 +1,8 @@
-This trigger shakes a character.
+Shakes a character for a set duration.
 
----
-
-### Character
-The character to shake.
-
-### Magnitude
-The farthest displacement the shake can reach.
-
-### Duration
-How long this trigger will last.
-
-### Don't Decay
-If true, the shake will <u>not</u> weaken overtime.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| Character | `character` | - | The character to shake. |
+| Magnitude | `magnitude` | `4` | The maximum displacement of the shake, in pixels. |
+| Duration | `duration` | `1.0` | How long the shake lasts, in seconds. |
+| Don't Decay | `noDecay` | `false` | When enabled, the shake maintains full intensity for the entire duration instead of weakening over time. |

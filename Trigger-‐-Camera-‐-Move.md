@@ -1,30 +1,11 @@
-This trigger moves the camera to a set position or to a position from the camera's position.
+Moves the camera to a new position and/or rotation over time.
 
----
-
-### X
-Horizontal position.
-
-### Y
-Vertical position.
-
-### Angle
-Rotational position.
-
-### Position Mode
-How the system will use these values.
-- Absolute - Moves the camera's position to the X and Y coordinates.
-- Relative (default) - Moves the camera's position by X and Y units relative to the camera's current position.
-
-### Duration
-How long this trigger will last.
-
-### Easing Type
-How the camera will be moved. See https://easings.net/ for an idea as to how this works.<br>
-Sinusoidal is the default easing type.
-
-### Easing Direction
-How much the easing will affect the movement.
-- In - The easing effect occurs **at the start** of the trigger.
-- Out - The easing effect occurs **at the end** of the trigger.
-- In and Out (default) - The easing effect occurs **both at the start and the end** of the trigger.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| X | `x` | `0` | Target horizontal position, in pixels. |
+| Y | `y` | `0` | Target vertical position, in pixels. |
+| Angle | `angle` | `0` | Target rotation, in degrees. |
+| Position Mode | `mode` | `relative` | `relative` offsets from the camera's current position; `absolute` moves to an exact position in the world. |
+| Duration | `duration` | `1.0` | How long the movement takes, in seconds. |
+| Easing Type | `easeType` | `Sinusoidal` | The easing curve to use for the movement. |
+| Easing Direction | `easeDirection` | `InOut` | Whether the easing applies at the start, end, or both. |

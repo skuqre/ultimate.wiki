@@ -1,22 +1,9 @@
-This trigger changes the scale of a prop.
+Scales a prop to a new size over time.
 
----
-
-### Prop
-The prop to scale.
-
-### Scale
-The scale for the prop to change to.
-
-### Duration
-How long this trigger will last.
-
-### Easing Type
-How the scale will be eased. See https://easings.net/ for an idea as to how this works.<br>
-Sinusoidal is the default easing type.
-
-### Easing Direction
-How much the easing will affect the movement.
-- In - The easing effect occurs **at the start** of the trigger.
-- Out - The easing effect occurs **at the end** of the trigger.
-- In and Out (default) - The easing effect occurs **both at the start and the end** of the trigger.
+| Field | Key | Default | Description |
+|-------|-----|---------|-------------|
+| Prop | `prop` | - | The prop to scale. |
+| Scale | `scale` | `1.0` | Target size multiplier. `2.0` is twice the normal size. |
+| Duration | `duration` | `1.0` | How long the scaling takes, in seconds. |
+| Easing Type | `easeType` | `Sinusoidal` | The easing curve to use for the scaling. |
+| Easing Direction | `easeDirection` | `InOut` | Whether the easing applies at the start, end, or both. |
