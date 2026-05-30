@@ -9,13 +9,13 @@
 <li><a href="#where-do-i-get-background-music">Where do I get Background Music?</li>
 </ul>
 </td></tr></table>
-USC provides you four tracks similar to the game's actual Scenario screen.
-1. Background Music (BGM)
-2. Ambient
-3. Sound Effects (SFX)
-4. Voice Over (VO)
-
-<br><br><br>
+<p>USC provides you with four tracks similar to the game's actual Scenario screen.</p>
+<ol>
+<li>Background Music (BGM)</li>
+<li>Ambient</li>
+<li>Sound Effects (SFX)</li>
+<li>Voice Over (VO)</li>
+</ol>
 
 ## Background Music and Ambient
 The Background Music and Ambient tracks act similar to each other; they loop in the background, persist between Dialogue entries, and are able to fade in when playing.
