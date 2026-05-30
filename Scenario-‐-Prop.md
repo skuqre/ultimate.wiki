@@ -8,7 +8,7 @@ Props are images and videos you can add to the Scenario world. Props have most o
 |----------|-------------|
 | `Prop ID` | Automatically assigned when the character is imported. USC uses this ID to refer to the prop in all operations. |
 | `Name` | The prop's display name. Automatically assigned, but you can edit it freely. |
-| `Layer` | The prop's layer. Refer to the Layers page for more information. |
+| `Layer` | The prop's layer. Refer to the [Layers](/skuqre/ultimate/wiki/Scenario-%u2010-Layers) page for more information. |
 
 ### Transforms
 | Property | Unit | Description |
