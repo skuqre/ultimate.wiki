@@ -3,7 +3,7 @@ The Scenario world is... well, where everything happens. Characters and props ar
 
 In the Scenario world, the center is at (`960`, `540`).
 
-### Inspector Properties
+## Inspector Properties
 
 ### Identity & Appearance
 | Property | Description |
