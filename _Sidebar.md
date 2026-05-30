@@ -19,12 +19,6 @@
 
 - [Simple Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Simple-Text-Formatting/)
 - [Fancy Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting/)
-  - [`<wv>` Wave](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#wave)
-  - [`<sh>` Shake](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#shake)
-  - [`<cl>` Color](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#color)
-  - [`<wh>` Whirl](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#whirl)
-  - [`<gl>` Glow](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#glow)
-  - [`<tf>` Transform](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#transform)
 - [Dialogue Types](/skuqre/ultimate/wiki/Dialogue-‐-Types/)
 - [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
 
