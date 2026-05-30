@@ -111,7 +111,7 @@ Let's see our results...
 <img alt="image" width="800" src="https://github.com/user-attachments/assets/28049dbe-2980-40f9-8d55-2d7ff2ca9ed2" />
 </p>
 
-Well done! Now, let's present with the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/fe724a39-25e3-4142-b0fe-672b7a2a75ca" /> Present button located at the top left of the Timeline panel, which at the bottom right of the interface.
+Well done! Now, let's present with the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/fe724a39-25e3-4142-b0fe-672b7a2a75ca" /> Present button located at the top left of the Timeline panel, which is at the bottom right of the interface.
 
 <p align="center">
 <img alt="image" width="800" src="https://github.com/user-attachments/assets/a4c745a6-b4cb-4210-b4a8-e8a4d32a90fd" />
