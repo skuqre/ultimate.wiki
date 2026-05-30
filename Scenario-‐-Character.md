@@ -12,6 +12,7 @@ Characters are the main bones of a Scenario. Characters allow your writing to be
 
 ### Animation
 | Property | Description |
+|----------|-------------|
 | `Initial Expression` | The animation to play when the Scenario starts. When set to `Automatic`, USC tries `idle`, `aim_idle`, then `cover_idle` in order and uses the first one found. |
 | `Talk Start Animation` | The animation to play when this character begins talking. When set to `Automatic`, USC looks for `talk_start`. If not found, no animation plays. |
 | `Talk End Animation` | The animation to play when this character stops talking. When set to `Automatic`, USC looks for `talk_end`. If not found, no animation plays. |
