@@ -1,5 +1,6 @@
 ## Introduction
-Props are images and videos you can add to the Scenario world. Props have most of the properties and abilities a Character would have, but are limited to some areas (e.g. talking animations, or any animations for that matter).
+Props are images and videos you can add to the Scenario world. Props have most of the properties and abilities a Character would have, but are limited to some areas (e.g. talking animations, or any animations for that matter). They are added by pressing the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/af1578d7-0ffd-4e07-9353-db7095bc2dcb" /> Prop Panel Button in the Character Panel to switch to the Prop Panel, and pressing the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/64ba9bf3-5a59-4e47-8e46-0976eb9edd7b" /> button.
+
 
 ## Inspector Properties
 
