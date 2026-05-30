@@ -6,16 +6,25 @@
 
 ---
 
+### Scenario
+
+- [World](/skuqre/ultimate/wiki/Scenario-‐-World)
+- [Character](/skuqre/ultimate/wiki/Scenario-‐-Character)
+- [Prop](/skuqre/ultimate/wiki/Scenario-‐-Prop)
+- [Layers](/skuqre/ultimate/wiki/Scenario-‐-Layers)
+
+---
+
 ### Dialogue
 
 - [Simple Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Simple-Text-Formatting/)
 - [Fancy Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting/)
-  - [`<wv>` Wave](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#wave)
-  - [`<sh>` Shake](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#shake)
-  - [`<cl>` Color](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#color)
-  - [`<wh>` Whirl](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#whirl)
-  - [`<gl>` Glow](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#glow)
-  - [`<tf>` Transform](https://github.com/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#transform)
+  - [`<wv>` Wave](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#wave)
+  - [`<sh>` Shake](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#shake)
+  - [`<cl>` Color](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#color)
+  - [`<wh>` Whirl](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#whirl)
+  - [`<gl>` Glow](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#glow)
+  - [`<tf>` Transform](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#transform)
 - [Dialogue Types](/skuqre/ultimate/wiki/Dialogue-‐-Types/)
 - [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
 - [Special Blabla Names](/skuqre/ultimate/wiki/Dialogue-‐-Special-Blabla-Names/)
