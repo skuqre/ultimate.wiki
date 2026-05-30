@@ -27,7 +27,13 @@
   - [`<tf>` Transform](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting#transform)
 - [Dialogue Types](/skuqre/ultimate/wiki/Dialogue-‐-Types/)
 - [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
-- [Special Blabla Names](/skuqre/ultimate/wiki/Dialogue-‐-Special-Blabla-Names/)
+
+---
+
+### Blabla
+
+- [Special Blabla Names](/skuqre/ultimate/wiki/Blabla-‐-Special-Blabla-Names/)
+- [Blabla Profiles](/skuqre/ultimate/wiki/Blabla-‐-Blabla-Profiles/)
 
 ---
 
