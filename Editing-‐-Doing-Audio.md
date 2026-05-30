@@ -15,7 +15,7 @@ USC provides you four tracks similar to the game's actual Scenario screen.
 3. Sound Effects (SFX)
 4. Voice Over (VO)
 
-<br><br>
+<br><br><br>
 
 ## Background Music and Ambient
 The Background Music and Ambient tracks act similar to each other; they loop in the background, persist between Dialogue entries, and are able to fade in when playing.
