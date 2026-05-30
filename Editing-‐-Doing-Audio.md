@@ -1,17 +1,28 @@
-## Tracks
-
+## Introduction
+<table align="right"><tr><td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#background-music-and-ambient">Background Music and Ambient</a></li>
+<li><a href="#sound-effects-and-voice-over">Sound Effects and Voice Over</a></li>
+<li><a href="#stopping-the-tracks">Stopping the Tracks</a></li>
+<li><a href="#where-do-i-get-background-music">Where do I get Background Music?</li>
+</ul>
+</td></tr></table>
 USC provides you four tracks similar to the game's actual Scenario screen.
 1. Background Music (BGM)
 2. Ambient
 3. Sound Effects (SFX)
 4. Voice Over (VO)
 
-### Background Music and Ambient
+<br><br>
+
+## Background Music and Ambient
 The Background Music and Ambient tracks act similar to each other; they loop in the background, persist between Dialogue entries, and are able to fade in when playing.
 
 Only one entry needs to play the audio in the track in order for the track to persist between entries. Making multiple entries play the same audio on these tracks will cause the track to repeat the audio.
 
-### Sound Effects and Voice Over
+## Sound Effects and Voice Over
 The Sound Effects and Voice Over tracks act similar to each other, but unlike the Background Music and Ambient tracks, these only play the audio immediately with nothing else. These tracks also do not persist between entries, and these tracks get stopped when an entry is progressed/finished.
 
 ## Stopping the Tracks
