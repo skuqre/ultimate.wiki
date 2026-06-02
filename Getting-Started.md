@@ -126,8 +126,8 @@ Once you see her move her mouth while the "I'm here too, Sweetie!" or whatever y
 
 Click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/149c7777-7656-4cfd-bcce-1b33279f44cf" /> Save button to save to your PC. Otherwise, click the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9edf8621-39a3-4362-8b90-a301e907e105" /> Load button to load a Scenario (`.scn`) file. The respective keybinds for these buttons are `CTRL`+`S` and `CTRL`+`O` respectively.
 
-> [!IMPORTANT]
-> Be careful of loading Scenario files from people you do not trust.
+> [!CAUTION]
+> Be careful of loading Scenario files from people you do not trust. Scenario files are ZIP files internally--as such, Scenario files have the same vulnerabilities as all ZIP files.
 
 ## Adding Color (EXTRA)
 You may have noticed that the little bar on the character's name is not colored to Einkk's "accent" color. Let's fix that by adding a Color Definition for Einkk!
