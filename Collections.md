@@ -152,7 +152,7 @@ description: |
 </tr>
 </table>
 
-- **Colons separate a level from its value**. `name: "Secret Simulation"` means the value of `name` is `Secret Simulation`.
+- **Colons separate a key from its value**. `name: "Secret Simulation"` means the value of the key `name` is `Secret Simulation`.
 - **Quotes encase text, always**. For consistency among text, all **single line text-like values** must be encased with double quotation marks (`"`).
   - Properties like `name`, `author`, and `accent_color`.
   - If you'd like to put double quotes in a single line text-like value, use a backslash (`\`) to put quotation marks in.
