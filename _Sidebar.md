@@ -15,6 +15,11 @@
 
 ---
 
+### Collections
+- [Collections, as a whole](/skuqre/ultimate/wiki/Collections)
+
+---
+
 ### Dialogue
 
 - [Simple Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Simple-Text-Formatting/)
