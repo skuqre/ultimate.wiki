@@ -40,7 +40,7 @@ This file comprises your entire Collection. This file must always be in the top-
 >
 > https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows
 >
-> It's important, even in normal usage. *Did you know this option being disabled is why the [ILOVEYOU virus](https://en.wikipedia.org/wiki/ILOVEYOU) spread?*
+> It's important, even in normal everyday usage. *Did you know this option being disabled is why the [ILOVEYOU virus](https://en.wikipedia.org/wiki/ILOVEYOU) spread?*
 
 For an example and a template you can use, here's the `collection.yaml` file used for the Secret Simulation Collection:
 ```yaml
