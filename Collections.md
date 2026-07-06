@@ -1,9 +1,33 @@
 ## Introduction
+<table align="right"><tr><td>
+<b>Table of Contents</b>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#loading-a-collection">Loading a Collection</a></li>
+<li>
+<a href="#creating-a-collection">Creating a Collection</a>
+<ul>
+<li><a href="#the-manifest">The Manifest</a></li>
+<li><a href="#file-paths">File Paths</a></li>
+<li><a href="#zipping">Zipping</a></li>
+</ul>
+</li>
+</ul>
+</td></tr></table>
+
 Collections are archives of Scenarios that make up a whole story. It allows you to play a bunch of Scenarios as if it were an actual NIKKE Story Event. If you're looking for a way for USC to officially apply your Scenarios to a playable playlist, then Collections are exactly what you need!
 
 <p align="center">
 <img alt="Collection Menu for Secret Simulation" width="800" src="https://github.com/user-attachments/assets/121a5a89-a0a2-452b-bc4c-242850ac52c7" />
 </p>
+
+## Loading a Collection
+
+<p align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/86f0dcad-30b7-4357-a51c-1fda393ed41e" />
+</p>
+
+You can load in a Collection by clicking the <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/9af8a610-4360-480f-bb63-7fd268b1d008" /> Load Collection button in the Inspector Panel. Collections have the file extension `.scc`.
 
 ## Creating a Collection
 Creating a Collection does not need much external programs. Collections are essentially ZIP files with specific structure, so you can make them only with Notepad and the Windows' File Explorer.
@@ -412,7 +436,7 @@ collection-folder/
 
 You can organize your files in however way you see fit (except for `collection.yaml`, don't put it in a sub-folder), but everything must live inside **one shared folder** (no files outside your collection folder), and the file paths in your YAML **must correctly reflect wherever you placed them**.
 
-### Zipping to Create the Collection File
+### Zipping
 To create a Collection file, you must zip all your files to a `.zip`. The `collection.yaml` file **must sit at the very top level of the ZIP file**, not buried inside a sub-folder.
 
 When you open the ZIP file (before turning it into a Collection file), you must see the files you zipped like this:
