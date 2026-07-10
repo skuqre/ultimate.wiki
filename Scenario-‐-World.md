@@ -8,7 +8,7 @@ In the Scenario world, the center is at (`960`, `540`).
 ### Identity & Appearance
 | Property | Description |
 |----------|-------------|
-| `Scenario Name` | The name of your Scenario. Currently unused as of `v1.6.0-indev` but will be used in a later feature. |
+| `Scenario Name` | The name of your Scenario. Used for Collections and Discord RPC Status. |
 | `Widescreen` | Toggle your scenario to occupy more of the screen space by reducing the amount of letterboxing. |
 
 ### Camera
