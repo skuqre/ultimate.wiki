@@ -135,7 +135,7 @@ You may have noticed that the little bar on the character's name is not colored 
 If you're not in the main interface, click again to exit the Scenario presentation (assuming you've only added one Dialogue Entry), or click on the Skip button on the top right to get back immediately. Look back at the Character Panel and you may notice a <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/7dc4a1d9-a2b1-45c6-88b1-9913ffb0a190" /> Color Definitions button on there. Click on that to open up a new interface.
 
 <p align="center">
-<img alt="image" width="400" src="https://github.com/user-attachments/assets/15ad8710-1d99-4e44-a567-4d86585cecfd" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/353aa699-bd91-4f69-9f39-460d98317fe0" />
 </p>
 
 Here, you can define colors for specific names in the Scenario. Let's add in a new definition.
