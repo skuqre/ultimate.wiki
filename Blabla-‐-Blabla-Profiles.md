@@ -35,7 +35,7 @@ Click the avatar to see her profile and... Oh no!
 Let's add a proper profile for Anis. Set the avatar to be Anis's avatar, and make the name "Anis" as well.
 </td>
 <td>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/ed480603-e725-4293-bf57-0a3d70c5f818" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1e94a1b4-eff6-41eb-85c1-cf9c98af04f1" />
 </td>
 </tr>
 
