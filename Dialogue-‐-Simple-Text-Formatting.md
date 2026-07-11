@@ -8,6 +8,7 @@
 <li><a href="#italic"><code>&lt;i&gt;</code> Italic</a></li>
 <li><a href="#underlined"><code>&lt;u&gt;</code> Underlined</a></li>
 <li><a href="#strikethrough"><code>&lt;s&gt;</code> Strikethrough</a></li>
+<li><a href="#code"><code>&lt;code&gt;</code> Code</a></li>
 <li><a href="#header-1"><code>&lt;h1&gt;</code> Header 1</a></li>
 <li><a href="#header-2"><code>&lt;h2&gt;</code> Header 2</a></li>
 <li><a href="#header-3"><code>&lt;h3&gt;</code> Header 3</a></li>
@@ -18,7 +19,7 @@
 </td></tr></table>
 You can add simple text formatting tags to add emphasis or style to your dialogue. Do note that the custom styles can only apply to certain areas of the 
 interface.
-<br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ## Example Usage
 
@@ -98,6 +99,23 @@ Make parts of text have a line under them.
 </table>
 
 Make parts of text have a line striking through them. 
+
+## Code
+```html
+<code>This text will look like code.</code>
+```
+<table>
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/1d6ea566-6f89-43f2-ad08-1b701ee4099a" />
+</td>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/8df1edd6-ed59-4bf0-a2fa-cac8be5dd8d4" />
+</td>
+</tr>
+</table>
+
+Make parts of text have a monospace font. Like `this`. 
 
 ---
 
