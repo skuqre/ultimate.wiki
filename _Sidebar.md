@@ -60,6 +60,7 @@
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Move/">Character: Move</a></li>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Scale/">Character: Scale</a></li>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Shake/">Character: Shake</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Opacity/">Character: Opacity</a></li>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Character-‐-Set-Expression/">Character: Set Expression</a></li>
   </ul>
 </details>
@@ -69,6 +70,7 @@
   <ul>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Move/">Prop: Move</a></li>
     <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Scale/">Prop: Scale</a></li>
+    <li><a href="/skuqre/ultimate/wiki/Trigger-‐-Prop-‐-Opacity/">Prop: Opacity</a></li>
   </ul>
 </details>
 
