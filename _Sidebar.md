@@ -26,6 +26,7 @@
 - [Fancy Text Formatting](/skuqre/ultimate/wiki/Dialogue-‐-Fancy-Text-Formatting/)
 - [Dialogue Types](/skuqre/ultimate/wiki/Dialogue-‐-Types/)
 - [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-‐-Jumping/)
+- [Including the Reader](/skuqre/ultimate/wiki/Dialogue-‐-Including-the-Reader)
 
 ---
 
