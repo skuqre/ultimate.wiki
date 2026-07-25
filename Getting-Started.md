@@ -45,7 +45,7 @@ Once you see a "✓" appear, you are free to press the Reload button on the bott
 <img alt="Einkk added" width="800" src="https://github.com/user-attachments/assets/2d68c3d7-263e-4dad-bd00-f1dfd5a34771?t=1" />
 </p>
 
-Great! Looks like Einkk is added in. Though, she looks a little off on the view, doesn't she? Let's see what the panel on the top right can do! Click the little fullscreen button at the bottom right of that top left panel to zoom in.
+Great! Looks like Einkk is added in. Though, she looks a little off on the view, doesn't she? Let's see what the panel on the top right can do! Click the little fullscreen button at the bottom right of that top right panel to zoom in.
 
 <p align="center">
 <img alt="image" width="800" src="https://github.com/user-attachments/assets/1dbfd81d-bc33-4577-a697-e94b608249de?t=1" />
