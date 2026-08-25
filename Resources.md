@@ -21,9 +21,21 @@
 
   To load songs from NKAS Jukebox to USC:
   1. Search for a song you'd like. If you're looking for a specific mood, maybe the Curated Albums in the bottom can help you out!
-  2. Press the second chain icon (appears when you hover your mouse over a song), which allows you to copy the Audio File URL the Jukebox fetches to load in.<br>
-     <img alt="image" src="https://github.com/user-attachments/assets/c0227e93-dd97-4f25-9d31-7bc47916b755" />
-  3. Press "Load from URL" in USC, and paste the copied link in the popup that shows up.
+  2. You can get the song file in two ways.
+
+     **Direct Download**
+
+     You can directly download songs by clicking on the Download button when you hover your mouse over a song.
+
+     <img alt="image" src="https://github.com/user-attachments/assets/7155df91-2ffa-46b9-a015-fb946f2adf69" />
+
+     **Using the Jukebox URL**
+
+     a. Press the second chain icon (appears when you hover your mouse over a song), which allows you to copy the Audio File URL the Jukebox fetches to load in.
+
+        <img alt="image" src="https://github.com/user-attachments/assets/9d977492-60b0-4f08-a3d2-a26dd5c75155" />
+
+     b. Press "Load from URL" in USC, and paste the copied link in the popup that shows up.
   4. It should load immediately.
 
   If you tried to load in a Boss Theme that does not have a definitive end and has a looping version (e.g. Kraken's Theme,  Ziz's Theme), add a `_loop` before the `.mp3` in the link you copied. For example, `https://jukebox.nkas.workers.dev/?file=bgm_boss_bbg004.mp3` to `https://jukebox.nkas.workers.dev/?file=bgm_boss_bbg004_loop.mp3`.
