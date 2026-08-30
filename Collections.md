@@ -12,6 +12,7 @@
 <li><a href="#zipping">Zipping</a></li>
 </ul>
 </li>
+<li><a href="#creating-an-advise-collection">Creating an Advise Collection</a></li>
 </ul>
 </td></tr></table>
 
@@ -507,3 +508,216 @@ to
 </table>
 
 And hey presto! There's your Collection!
+
+## Creating an Advise Collection
+
+An Advise Collection is a Collection made to feel like an actual Advise session. It turns USC into the Advise interface, where clicking on "Advise" will pick a random (untouched) Scenario from the `scenarios` list.
+
+<img alt="image" src="https://github.com/user-attachments/assets/60e60627-4211-43b8-9647-ab5800fb58ec" />
+
+<br>
+
+For a templace, you can use the YAML from the Advising Einkk Collection below.
+<details>
+<summary>Click to see YAML</summary>
+
+```yaml
+name: "Advising Einkk"
+author: "skuqre"
+description: |
+  Einkk asks you life's biggest questions.
+accent_color: "#00ff86"
+collection_version: "1.0"
+usc_version: "1.7.3-indev"
+advise:
+  character_name: "Einkk"
+  rank:
+    min: 1
+    max: 40
+character:
+  model_path: "model/c928_00"
+  offsets:
+    x: 0
+    y: 150
+    scale: 0.75
+bgm:
+  audio_path: "advisebgm.mp3"
+  audio_volume: 0.3
+  audio_fade: 0.5
+scenarios:
+  - file: "ADVISE 01.scn"
+    order: 0
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 02.scn"
+    order: 1
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 03.scn"
+    order: 2
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 04.scn"
+    order: 3
+    correct_answer:
+      entry_index: 2
+      choice_index: 0
+  - file: "ADVISE 05.scn"
+    order: 4
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 06.scn"
+    order: 5
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 07.scn"
+    order: 6
+    correct_answer:
+      entry_index: 6
+      choice_index: -1
+  - file: "ADVISE 08.scn"
+    order: 7
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 09.scn"
+    order: 8
+    correct_answer:
+      entry_index: 5
+      choice_index: 0
+  - file: "ADVISE 10.scn"
+    order: 9
+    correct_answer:
+      entry_index: 3
+      choice_index: 0
+  - file: "ADVISE 11.scn"
+    order: 10
+    correct_answer:
+      entry_index: 3
+      choice_index: 1
+  - file: "ADVISE 12.scn"
+    order: 11
+    correct_answer:
+      entry_index: 4
+      choice_index: 1
+  - file: "ADVISE 13.scn"
+    order: 12
+    correct_answer:
+      entry_index: 3
+      choice_index: 1
+  - file: "ADVISE 14.scn"
+    order: 13
+    correct_answer:
+      entry_index: 3
+      choice_index: -1
+  - file: "ADVISE 15.scn"
+    order: 14
+    correct_answer:
+      entry_index: 3
+      choice_index: 1
+  - file: "ADVISE 16.scn"
+    order: 15
+    correct_answer:
+      entry_index: 3
+      choice_index: 1
+  - file: "ADVISE 17.scn"
+    order: 16
+    correct_answer:
+      entry_index: 4
+      choice_index: 1
+  - file: "ADVISE 18.scn"
+    order: 17
+    correct_answer:
+      entry_index: 2
+      choice_index: 1
+  - file: "ADVISE 19.scn"
+    order: 18
+    correct_answer:
+      entry_index: 9
+      choice_index: 1
+  - file: "ADVISE 20.scn"
+    order: 19
+    correct_answer:
+      entry_index: 2
+      choice_index: 1
+```
+
+</details>
+
+**Advise**
+```yaml
+advise:
+  character_name: "Einkk"
+  rank:
+    min: 1
+    max: 40
+```
+This block is needed to turn the Collection to an Advise Collection.
+- `character_name`: The character that we're advising. This directly modifies the gray text under the "RANK" text that displays the name.
+- `rank`: The rank system this Advise will use. The progress for the Rank is calculated by the touched Advises vs the total Advises.
+  - `min`: The minimum rank, should be 1 for most cases.
+  - `max`: The maximum rank. Can be anything.
+
+**Correct Answer (Scenario file)**
+```yaml
+  - file: "ADVISE 20.scn"
+    order: 19
+    correct_answer:
+      entry_index: 2
+      choice_index: 1
+```
+In an item in the Scenarios list, you need to include this small `correct_answer` block to make USC know which one is the correct answer.
+- `correct_answer`: Sets a correct answer to a Choice-type entry.
+  - `entry_index`: The zero-based index of the Choice-type Dialogue Entry USC has to track.
+  - `choice_index`: The zero-based index of the choice in the Choice-type entry.
+
+<table>
+<tr>
+<td><img alt="image" src="https://github.com/user-attachments/assets/04384c79-371b-4d41-9e4c-03d8d017db29" /></td>
+<td>
+
+Let's say you have a set up like this.
+
+To find `entry_index`, count from the top of the Dialogue Entry list, starting from zero.
+- `0`: "Entry 0"
+- `1`: "Entry 1"
+- `2`: "Entry 2"
+- `3`: "Choice 0, Choice 1"
+
+The Choice-type entry is at index `3`, so our `entry_index` is `3`.
+
+</td>
+</tr>
+
+<tr>
+<td>
+<img alt="image" src="https://github.com/user-attachments/assets/d0921e79-242c-49ea-b98b-6ae2c0c997fe" />
+</td>
+<td>
+
+Now, let's look for `choice_index`.
+
+Same philosophy for `entry_index`, where you count from the top of the Choice list, starting from zero.
+- `0`: "Choice 0"
+- `1`: "Choice 1"
+
+Now, it'll be up to you which one of the two is the right answer.
+
+If you're doing a Paradox question where there is no right answer, you can put in:
+- `-1`: "Both answers are correct"
+- `-2`: "Both answers are wrong"
+
+This little block will define whether a `120` or a `100` notification will show up when the Advise Scenario is opened through the Advise Collection Menu.
+
+</td>
+
+</tr>
+
+</table>
+
+If you'd like to learn more on creating an Advise Scenario with multiple branches, it is recommended to look into [Dialogue Jumping](/skuqre/ultimate/wiki/Dialogue-%E2%80%90-Jumping/), the key concept that makes Advise Scenarios possible.
