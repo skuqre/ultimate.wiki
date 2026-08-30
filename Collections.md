@@ -517,7 +517,7 @@ An Advise Collection is a Collection made to feel like an actual Advise session.
 
 <br>
 
-For a templace, you can use the YAML from the Advising Einkk Collection below.
+For a template, you can use the YAML from the Advising Einkk Collection below.
 <details>
 <summary>Click to see YAML</summary>
 
