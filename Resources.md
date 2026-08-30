@@ -25,17 +25,20 @@
 
      **Direct Download**
 
-     You can directly download songs by clicking on the Download button when you hover your mouse over a song.
+     You can directly download songs by clicking on the Download button from clicking the additional items button when you hover over a song.
+     
+     <img alt="image" src="https://github.com/user-attachments/assets/5dd15525-2f3a-4587-9b43-e41135a4260c" />
 
-     <img alt="image" src="https://github.com/user-attachments/assets/7155df91-2ffa-46b9-a015-fb946f2adf69" />
+     Once downloaded, you can click on "Load from files" and find your downloaded file from the file selector.
 
      **Using the Jukebox URL**
 
-     a. Press the second chain icon (appears when you hover your mouse over a song), which allows you to copy the Audio File URL the Jukebox fetches to load in.
+     Pressing the "Copy Jukebox Link" will copy a link to your clipboard.
 
-        <img alt="image" src="https://github.com/user-attachments/assets/9d977492-60b0-4f08-a3d2-a26dd5c75155" />
+     <img alt="image" src="https://github.com/user-attachments/assets/bafe85a9-557b-46f6-9ea5-d26a81d0c77f" />
 
-     b. Press "Load from URL" in USC, and paste the copied link in the popup that shows up.
+     Once copied, click on "Load from URL" in the interface, and paste the link on the field that appears.
+
   4. It should load immediately.
 
   If you tried to load in a Boss Theme that does not have a definitive end and has a looping version (e.g. Kraken's Theme,  Ziz's Theme), add a `_loop` before the `.mp3` in the link you copied. For example, `https://jukebox.nkas.workers.dev/?file=bgm_boss_bbg004.mp3` to `https://jukebox.nkas.workers.dev/?file=bgm_boss_bbg004_loop.mp3`.
