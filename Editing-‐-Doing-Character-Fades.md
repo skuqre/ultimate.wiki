@@ -4,7 +4,7 @@ When doing Character Fades, there must be some considerations. Character Fades d
 ## Character Fades
 
 <img align="right" alt="image" src="https://github.com/user-attachments/assets/86909a4a-2113-42f0-95ba-28cda971edf3" />
-Character Fades can be set through the Character Fade list. To make a character fade in or out, click on "Add character to fade" and it'll create a new slot for you to change. The first item in the list is a "slot" you can change. 
+Character Fades can be set through the Character Fade list. To make a character fade in or out, click on "Add character to fade" and it'll create a new slot for you to change. The first item in the list of the example image to the right is a "slot", and you can add more than one. 
 <br><br>
 Here's what they are from left to right:
 <ul>
