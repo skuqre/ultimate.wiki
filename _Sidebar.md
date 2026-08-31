@@ -40,9 +40,9 @@
 ### Editing
 
 - [Applying Filters](/skuqre/ultimate/wiki/Editing-‐-Applying-Filters/)
-- [Doing Audio](/skuqre/ultimate/wiki/Editing-%E2%80%90-Doing-Audio)
-- [Doing Camera](/skuqre/ultimate/wiki/Doing-Camera)
-- [Doing Character Fades](/skuqre/ultimate/wiki/Doing-Character-Fades)
+- [Doing Audio](/skuqre/ultimate/wiki/Editing-‐-Doing-Audio/)
+- [Doing Camera](/skuqre/ultimate/wiki/Editing-‐-Doing-Camera/)
+- [Doing Character Fades](/skuqre/ultimate/wiki/Editing-‐-Doing-Character-Fades/)
 
 ---
 
