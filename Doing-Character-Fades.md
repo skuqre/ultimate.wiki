@@ -7,12 +7,16 @@ When doing Character Fades, there must be some considerations. Character Fades d
 Character Fades can be set through the Character Fade list. To make a character fade in or out, click on "Add character to fade" and it'll create a new slot for you to change. The first item in the list is a "slot" you can change. 
 <br><br>
 Here's what they are from left to right:
-- `Character`: The Character to fade. When `None`, no characters will be faded.
-- `Duration`: How long the fading takes. The longer it is, the choppier the dither fade animation will be.
-- `Delay`: How long until the fading happens from progressing to the Entry.
-- `Direction`: The direction in which the Character will fade.
-  - **In**: The character goes from invisible to visible.
-  - **Out**: The character goes from visible to invisible.
+<ul>
+<li><code>Character</code>: The Character to fade. When <code>None</code>, no characters will be faded.</li>
+<li><code>Duration</code>: How long the fading takes. The longer it is, the choppier the dither fade animation will be.</li>
+<li><code>Delay</code>: How long until the fading happens from progressing to the Entry.</li>
+<li><code>Direction</code>: The direction in which the Character will fade.</li>
+<ul>
+  <li><b>In</b>: The character goes from invisible to visible.</li>
+  <li><b>Out</b>: The character goes from visible to invisible.</li>
+</ul>
+</ul>
 
 ## Very Important Caveat
 When doing Character Fades, there must be a default state this character has at the **_first_ Dialogue Entry**. That means, you have to put a slot for your Character in the first Dialogue Entry and set their default "fade" state there.
