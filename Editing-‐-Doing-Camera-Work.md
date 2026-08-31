@@ -13,7 +13,7 @@ Focusing is located in the Edit Panel while having a Dialogue Entry selected. Th
 Also, when the camera toggle in the viewport is active and you move the camera through the viewport, the currently selected Dialogue Entry's focus values will change to the cameras position, making it focus to the position you moved the camera to. This is an easy way to create freehand pans.
 <br><br>
 This is used when making simple pans to characters that speak in the Entry.
-<br><br><br><br><br><br><br>
+<br><br><br>
 
 ## Triggers
 
