@@ -17,6 +17,8 @@
 <li>Voice Over (VO)</li>
 </ol>
 
+They are available in the Edit Panel, when you have a Dialogue Entry selected. In the interface, you can load in two ways: through your files, or through an external URL. You can also delete certain files if they end up unused.
+
 ## Background Music and Ambient
 The Background Music and Ambient tracks act similar to each other; they loop in the background, persist between Dialogue entries, and are able to fade in when playing.
 
