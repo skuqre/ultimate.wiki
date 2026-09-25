@@ -33,7 +33,7 @@
 
      **Using the Jukebox URL**
 
-     Pressing the "Copy Jukebox Link" will copy a link to your clipboard.
+     Pressing on "Copy Jukebox Link" will copy a link to your clipboard.
 
      <img alt="image" src="https://github.com/user-attachments/assets/bafe85a9-557b-46f6-9ea5-d26a81d0c77f" />
 
