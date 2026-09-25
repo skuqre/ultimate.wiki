@@ -18,3 +18,18 @@ Answer times may vary.
 
 Of course, there comes a time where you want to share it to places--that's where the rules come in. USC's creators and contributors are not responsible for what happens to you at that point.
 
+## What are some examples of it at work?
+Complete projects can be presented through the actual Scenario file or through a recorded video. USC is **not** a renderer, and you have to record your output with a screen recorder.
+
+- ### Secret Simulation<br><a href="https://drive.google.com/file/d/1YAB4ix0FFL3VQuwpZQeZOmuGlBaTWuJp/view?usp=drive_link" target="_blank"><kbd>&nbsp;Click here to download Collection (Google Drive)&nbsp;</kbd></a> <a href="https://www.youtube.com/watch?v=ys9ARN3gkX4" target="_blank"><kbd>&nbsp;Click here to watch (YouTube)&nbsp;</kbd></a>
+  Einkk and the Commander test new simulations. Three women dressed in red, yellow, and blue are out to find his whereabouts.
+
+- ### Advising Einkk<br><a href="https://drive.google.com/file/d/1s76Qh2AHYG_vp-Vl8dGDfMcnetNxyWF4/view?usp=drive_link" target="_blank"><kbd>&nbsp;Click here to download Collection (Google Drive)&nbsp;</kbd></a> <a href="https://www.youtube.com/watch?v=CSsqcTDaFDE" target="_blank"><kbd>&nbsp;Click here to watch (YouTube)&nbsp;</kbd></a>
+  Einkk asks you some of life's biggest questions. Contains 20 full questions, each with choices that have different outcomes, save for 2 paradoxical questions.
+
+When loading through USC, click on this button in the Inspector Panel:
+
+<img alt="image" src="https://github.com/user-attachments/assets/753d0497-525f-481b-964b-0df59e0ea606" />
+
+and select the Collection you downloaded through the file picker. Once USC says "Loading collection...", you're all good.
+
