@@ -152,6 +152,9 @@ To the right of that field is a color picker. Since I have my own accent color f
 <img alt="image" width="400" src="https://github.com/user-attachments/assets/d92a88b0-a18d-4748-945f-805aa6de35dd" />
 </p>
 
+> [!NOTE]
+> If you're using names in other languages, you'll have to put the name in the different language in this interface and the other interfaces as well. For example, if I want to use Einkk's Korean name, "잉크", then it has to be "잉크" everywhere as well.
+
 Click on "Save" to save your changes.
 
 With that set up, you will notice that some parts of the interface have changed with the color you have defined. It's all done and set from here!
